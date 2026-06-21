@@ -1,0 +1,28 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
+output/*
+!output/.gitkeep
+.openkb/*.lock
+references/*/
+
+# Private/local source corpus. Keep these files available to local extraction
+# tools without publishing captures, archives, handovers, or personal notes.
+raw/*
+!raw/.gitkeep
+!raw/captures/
+raw/captures/*
+!raw/captures/.gitkeep
+
+# Full-text conversions are reproducible from the private/local corpus and may
+# contain third-party material. Curated summaries elsewhere in wiki/ are public.
+wiki/sources/*
+!wiki/sources/.gitkeep
+wiki/reports/local-extraction.json
+
+# Locally extracted workbook sheets; the normalized Tamil-247 inventory is public.
+data/inventory/source_sheets/

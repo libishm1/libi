@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>Synthetic glyph submission fixture</title>
+  <rect width="512" height="512" fill="#ffffff"/>
+  <path
+    d="M118 350 C110 266 153 190 225 178 C285 168 330 202 327 251 C324 302 263 325 212 295 C174 273 177 220 216 196 M327 251 C354 260 377 286 382 326 C386 357 373 382 348 392"
+    fill="none"
+    stroke="#111111"
+    stroke-width="18"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <circle cx="296" cy="139" r="18" fill="none" stroke="#111111" stroke-width="14"/>
+</svg>

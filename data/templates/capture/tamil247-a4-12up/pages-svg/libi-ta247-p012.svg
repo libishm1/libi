@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210.0mm" height="297.0mm" viewBox="0 0 210.0 297.0">
+<rect width="210" height="297" fill="#fff"/>
+<style>text{font-family:"Nirmala UI","Noto Sans Tamil","Arial Unicode MS",sans-serif}.meta{font-size:3px;fill:#333}.id{font-size:2.5px;font-weight:700;fill:#222}.ta{font-size:5.5px;font-weight:600;fill:#111}.latin{font-size:3.2px;fill:#222}.hint{font-size:2.3px;fill:#777}.line{stroke:#777;stroke-width:.25}.cell{fill:none;stroke:#777;stroke-width:.28}.draw{fill:none;stroke:#d5d5d5;stroke-width:.2}</style>
+<rect x="5.0" y="5.0" width="8.0" height="8.0" fill="#000"/><rect x="7.286" y="7.286" width="1.143" height="1.143" fill="#fff"/><rect x="8.429" y="7.286" width="1.143" height="1.143" fill="#fff"/><rect x="9.571" y="7.286" width="1.143" height="1.143" fill="#fff"/><rect x="7.286" y="8.429" width="1.143" height="1.143" fill="#fff"/><rect x="9.571" y="8.429" width="1.143" height="1.143" fill="#fff"/><rect x="7.286" y="9.571" width="1.143" height="1.143" fill="#fff"/><rect x="8.429" y="9.571" width="1.143" height="1.143" fill="#fff"/><rect x="9.571" y="9.571" width="1.143" height="1.143" fill="#fff"/>
+<rect x="197.0" y="5.0" width="8.0" height="8.0" fill="#000"/><rect x="199.286" y="7.286" width="1.143" height="1.143" fill="#fff"/><rect x="201.571" y="7.286" width="1.143" height="1.143" fill="#fff"/><rect x="199.286" y="8.429" width="1.143" height="1.143" fill="#fff"/><rect x="200.429" y="8.429" width="1.143" height="1.143" fill="#fff"/><rect x="201.571" y="8.429" width="1.143" height="1.143" fill="#fff"/><rect x="199.286" y="9.571" width="1.143" height="1.143" fill="#fff"/><rect x="201.571" y="9.571" width="1.143" height="1.143" fill="#fff"/>
+<rect x="5.0" y="284.0" width="8.0" height="8.0" fill="#000"/><rect x="7.286" y="286.286" width="1.143" height="1.143" fill="#fff"/><rect x="8.429" y="286.286" width="1.143" height="1.143" fill="#fff"/><rect x="9.571" y="286.286" width="1.143" height="1.143" fill="#fff"/><rect x="7.286" y="287.429" width="1.143" height="1.143" fill="#fff"/><rect x="7.286" y="288.571" width="1.143" height="1.143" fill="#fff"/><rect x="8.429" y="288.571" width="1.143" height="1.143" fill="#fff"/><rect x="9.571" y="288.571" width="1.143" height="1.143" fill="#fff"/>
+<rect x="197.0" y="284.0" width="8.0" height="8.0" fill="#000"/><rect x="199.286" y="286.286" width="1.143" height="1.143" fill="#fff"/><rect x="201.571" y="286.286" width="1.143" height="1.143" fill="#fff"/><rect x="199.286" y="287.429" width="1.143" height="1.143" fill="#fff"/><rect x="199.286" y="288.571" width="1.143" height="1.143" fill="#fff"/><rect x="200.429" y="288.571" width="1.143" height="1.143" fill="#fff"/><rect x="201.571" y="288.571" width="1.143" height="1.143" fill="#fff"/>
+<text x="105" y="10" text-anchor="middle" font-size="5" font-weight="700">LIBI GLYPH CAPTURE</text>
+<text x="105" y="15" text-anchor="middle" class="id">LIBI-TA247-P012</text>
+<text x="15" y="22" class="meta">Artist:</text><line x1="29" y1="22.5" x2="82" y2="22.5" class="line"/>
+<text x="91" y="22" class="meta">Date:</text><line x1="102" y1="22.5" x2="135" y2="22.5" class="line"/>
+<text x="143" y="22" class="meta">Session:</text><line x1="160" y1="22.5" x2="195" y2="22.5" class="line"/>
+<text x="105" y="27" text-anchor="middle" class="hint">Draw only inside pale boxes · keep marks away from edges · photograph the complete page</text>
+<rect x="12.000" y="31.000" width="62.000" height="62.250" class="cell"/>
+<rect x="16.000" y="44.000" width="54.000" height="45.250" rx="1" class="draw"/>
+<text x="14.000" y="35.000" class="id">ta247-133</text>
+<text x="43.000" y="38.200" text-anchor="middle" class="ta">பெ</text>
+<text x="72.000" y="35.000" text-anchor="end" class="latin">pe</text>
+<text x="14.000" y="91.250" class="hint">C01</text>
+<rect x="74.000" y="31.000" width="62.000" height="62.250" class="cell"/>
+<rect x="78.000" y="44.000" width="54.000" height="45.250" rx="1" class="draw"/>
+<text x="76.000" y="35.000" class="id">ta247-134</text>
+<text x="105.000" y="38.200" text-anchor="middle" class="ta">பே</text>
+<text x="134.000" y="35.000" text-anchor="end" class="latin">pee</text>
+<text x="76.000" y="91.250" class="hint">C02</text>
+<rect x="136.000" y="31.000" width="62.000" height="62.250" class="cell"/>
+<rect x="140.000" y="44.000" width="54.000" height="45.250" rx="1" class="draw"/>
+<text x="138.000" y="35.000" class="id">ta247-135</text>
+<text x="167.000" y="38.200" text-anchor="middle" class="ta">பை</text>
+<text x="196.000" y="35.000" text-anchor="end" class="latin">pai</text>
+<text x="138.000" y="91.250" class="hint">C03</text>
+<rect x="12.000" y="93.250" width="62.000" height="62.250" class="cell"/>
+<rect x="16.000" y="106.250" width="54.000" height="45.250" rx="1" class="draw"/>
+<text x="14.000" y="97.250" class="id">ta247-136</text>
+<text x="43.000" y="100.450" text-anchor="middle" class="ta">பொ</text>
+<text x="72.000" y="97.250" text-anchor="end" class="latin">po</text>
+<text x="14.000" y="153.500" class="hint">C04</text>
+<rect x="74.000" y="93.250" width="62.000" height="62.250" class="cell"/>
+<rect x="78.000" y="106.250" width="54.000" height="45.250" rx="1" class="draw"/>
+<text x="76.000" y="97.250" class="id">ta247-137</text>
+<text x="105.000" y="100.450" text-anchor="middle" class="ta">போ</text>
+<text x="134.000" y="97.250" text-anchor="end" class="latin">poo</text>
+<text x="76.000" y="153.500" class="hint">C05</text>
+<rect x="136.000" y="93.250" width="62.000" height="62.250" class="cell"/>
+<rect x="140.000" y="106.250" width="54.000" height="45.250" rx="1" class="draw"/>
+<text x="138.000" y="97.250" class="id">ta247-138</text>
+<text x="167.000" y="100.450" text-anchor="middle" class="ta">பௌ</text>
+<text x="196.000" y="97.250" text-anchor="end" class="latin">pau</text>
+<text x="138.000" y="153.500" class="hint">C06</text>
+<rect x="12.000" y="155.500" width="62.000" height="62.250" class="cell"/>
+<rect x="16.000" y="168.500" width="54.000" height="45.250" rx="1" class="draw"/>
+<text x="14.000" y="159.500" class="id">ta247-139</text>
+<text x="43.000" y="162.700" text-anchor="middle" class="ta">ம</text>
+<text x="72.000" y="159.500" text-anchor="end" class="latin">ma</text>
+<text x="14.000" y="215.750" class="hint">C07</text>
+<rect x="74.000" y="155.500" width="62.000" height="62.250" class="cell"/>
+<rect x="78.000" y="168.500" width="54.000" height="45.250" rx="1" class="draw"/>
+<text x="76.000" y="159.500" class="id">ta247-140</text>
+<text x="105.000" y="162.700" text-anchor="middle" class="ta">மா</text>
+<text x="134.000" y="159.500" text-anchor="end" class="latin">maa</text>
+<text x="76.000" y="215.750" class="hint">C08</text>
+<rect x="136.000" y="155.500" width="62.000" height="62.250" class="cell"/>
+<rect x="140.000" y="168.500" width="54.000" height="45.250" rx="1" class="draw"/>
+<text x="138.000" y="159.500" class="id">ta247-141</text>
+<text x="167.000" y="162.700" text-anchor="middle" class="ta">மி</text>
+<text x="196.000" y="159.500" text-anchor="end" class="latin">mi</text>
+<text x="138.000" y="215.750" class="hint">C09</text>
+<rect x="12.000" y="217.750" width="62.000" height="62.250" class="cell"/>
+<rect x="16.000" y="230.750" width="54.000" height="45.250" rx="1" class="draw"/>
+<text x="14.000" y="221.750" class="id">ta247-142</text>
+<text x="43.000" y="224.950" text-anchor="middle" class="ta">மீ</text>
+<text x="72.000" y="221.750" text-anchor="end" class="latin">mii</text>
+<text x="14.000" y="278.000" class="hint">C10</text>
+<rect x="74.000" y="217.750" width="62.000" height="62.250" class="cell"/>
+<rect x="78.000" y="230.750" width="54.000" height="45.250" rx="1" class="draw"/>
+<text x="76.000" y="221.750" class="id">ta247-143</text>
+<text x="105.000" y="224.950" text-anchor="middle" class="ta">மு</text>
+<text x="134.000" y="221.750" text-anchor="end" class="latin">mu</text>
+<text x="76.000" y="278.000" class="hint">C11</text>
+<rect x="136.000" y="217.750" width="62.000" height="62.250" class="cell"/>
+<rect x="140.000" y="230.750" width="54.000" height="45.250" rx="1" class="draw"/>
+<text x="138.000" y="221.750" class="id">ta247-144</text>
+<text x="167.000" y="224.950" text-anchor="middle" class="ta">மூ</text>
+<text x="196.000" y="221.750" text-anchor="end" class="latin">muu</text>
+<text x="138.000" y="278.000" class="hint">C12</text>
+</svg>

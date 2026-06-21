@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "libi-bisyllabary"
+version = "0.1.0"
+description = "Human-in-the-loop tooling for the Libi Tamil-English bisyllabary"
+requires-python = ">=3.11"
+dependencies = ["jsonschema>=4.20"]
+
+[project.optional-dependencies]
+image = ["numpy>=1.26", "Pillow>=10", "scipy>=1.11"]
+dev = ["pytest>=8"]
+
+[project.scripts]
+libi = "libi.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

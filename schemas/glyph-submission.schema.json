@@ -1,0 +1,85 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://libi.local/schemas/glyph-submission.schema.json",
+  "title": "Libi HILT glyph submission",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "submission_id",
+    "target_id",
+    "target_tamil",
+    "target_latin",
+    "asset",
+    "provenance"
+  ],
+  "properties": {
+    "schema_version": {"const": "1.0"},
+    "submission_id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9._-]+$"},
+    "target_id": {"type": "string", "pattern": "^ta247-[0-9]{3}$"},
+    "target_tamil": {"type": "string", "minLength": 1},
+    "target_latin": {"type": "string", "minLength": 1},
+    "reading_mode": {
+      "enum": ["simultaneous", "normal_tamil", "transformed_latin", "normal_latin", "exploratory"]
+    },
+    "transform": {
+      "enum": ["identity", "rotate_180", "mirror_x", "mirror_y", "negative_space", "shared_skeleton"]
+    },
+    "asset": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "media_type", "sha256"],
+      "properties": {
+        "path": {"type": "string"},
+        "media_type": {"enum": ["image/png", "image/jpeg", "image/svg+xml"]},
+        "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+        "canvas_width": {"type": "integer", "minimum": 1},
+        "canvas_height": {"type": "integer", "minimum": 1}
+      }
+    },
+    "structure": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "base_consonant": {"type": ["string", "null"]},
+        "vowel": {"type": ["string", "null"]},
+        "vowel_mark": {"type": ["string", "null"]},
+        "fragments": {"type": "array", "items": {"type": "string"}},
+        "stroke_count": {"type": "integer", "minimum": 1},
+        "join_type": {"enum": ["detached", "close", "touching", "bridged", "fused", "absorbed", "other"]}
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["creator", "method", "created_at"],
+      "properties": {
+        "creator": {"type": "string", "minLength": 1},
+        "method": {"enum": ["hand_drawn", "artist_vector", "rule_generated", "model_generated", "hybrid"]},
+        "parent_submission_ids": {"type": "array", "items": {"type": "string"}},
+        "generator": {"type": ["string", "null"]},
+        "generator_parameters": {"type": "object"},
+        "created_at": {"type": "string", "format": "date-time"},
+        "rights": {"type": ["string", "null"]}
+      }
+    },
+    "human_review": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "reviewer": {"type": "string"},
+        "tamil_readability": {"type": "integer", "minimum": 1, "maximum": 5},
+        "latin_readability": {"type": "integer", "minimum": 1, "maximum": 5},
+        "style_fidelity": {"type": "integer", "minimum": 1, "maximum": 5},
+        "stroke_naturalness": {"type": "integer", "minimum": 1, "maximum": 5},
+        "decision": {"enum": ["reject", "hold", "iterate", "accept_seed", "accept_final"]},
+        "notes": {"type": "string"}
+      }
+    },
+    "machine_scores": {
+      "type": "object",
+      "additionalProperties": {"type": "number", "minimum": 0, "maximum": 1}
+    },
+    "tags": {"type": "array", "items": {"type": "string"}}
+  }
+}

@@ -1,0 +1,248 @@
+﻿target_id,no,category,mei_row,uyir_col,tamil,unicode_codepoints,iso_formal,ascii_strict,tanglish_common,custom_glyph_empty,notes,source_basis
+ta247-001,1,Uyir vowel,,1,அ,U+0B85,a,a,a,,Independent vowel. Long vowels treated by length mark in formal romanization; ASCII uses doubled vowel.,Unicode Tamil chart; CMC pronunciation note; Pope alphabet table
+ta247-002,2,Uyir vowel,,2,ஆ,U+0B86,ā,aa,aa,,Independent vowel. Long vowels treated by length mark in formal romanization; ASCII uses doubled vowel.,Unicode Tamil chart; CMC pronunciation note; Pope alphabet table
+ta247-003,3,Uyir vowel,,3,இ,U+0B87,i,i,i,,Independent vowel. Long vowels treated by length mark in formal romanization; ASCII uses doubled vowel.,Unicode Tamil chart; CMC pronunciation note; Pope alphabet table
+ta247-004,4,Uyir vowel,,4,ஈ,U+0B88,ī,ii,ee / ii,,Independent vowel. Long vowels treated by length mark in formal romanization; ASCII uses doubled vowel.,Unicode Tamil chart; CMC pronunciation note; Pope alphabet table
+ta247-005,5,Uyir vowel,,5,உ,U+0B89,u,u,u,,Independent vowel. Long vowels treated by length mark in formal romanization; ASCII uses doubled vowel.,Unicode Tamil chart; CMC pronunciation note; Pope alphabet table
+ta247-006,6,Uyir vowel,,6,ஊ,U+0B8A,ū,uu,oo / uu,,Independent vowel. Long vowels treated by length mark in formal romanization; ASCII uses doubled vowel.,Unicode Tamil chart; CMC pronunciation note; Pope alphabet table
+ta247-007,7,Uyir vowel,,7,எ,U+0B8E,e,e,e,,Independent vowel. Long vowels treated by length mark in formal romanization; ASCII uses doubled vowel.,Unicode Tamil chart; CMC pronunciation note; Pope alphabet table
+ta247-008,8,Uyir vowel,,8,ஏ,U+0B8F,ē,ee,ae / ee,,Independent vowel. Long vowels treated by length mark in formal romanization; ASCII uses doubled vowel.,Unicode Tamil chart; CMC pronunciation note; Pope alphabet table
+ta247-009,9,Uyir vowel,,9,ஐ,U+0B90,ai,ai,ai,,Independent vowel. Long vowels treated by length mark in formal romanization; ASCII uses doubled vowel.,Unicode Tamil chart; CMC pronunciation note; Pope alphabet table
+ta247-010,10,Uyir vowel,,10,ஒ,U+0B92,o,o,o,,Independent vowel. Long vowels treated by length mark in formal romanization; ASCII uses doubled vowel.,Unicode Tamil chart; CMC pronunciation note; Pope alphabet table
+ta247-011,11,Uyir vowel,,11,ஓ,U+0B93,ō,oo,oh / oo,,Independent vowel. Long vowels treated by length mark in formal romanization; ASCII uses doubled vowel.,Unicode Tamil chart; CMC pronunciation note; Pope alphabet table
+ta247-012,12,Uyir vowel,,12,ஔ,U+0B94,au,au,au / ow,,Independent vowel. Long vowels treated by length mark in formal romanization; ASCII uses doubled vowel.,Unicode Tamil chart; CMC pronunciation note; Pope alphabet table
+ta247-013,13,Mei consonant,1,,க்,U+0B95 U+0BCD,k,k,k / g,,Pure consonant = base letter க + virama/pulli (்). Class: Vallinam.,Pope consonant table; Unicode Tamil chart
+ta247-014,14,Mei consonant,2,,ங்,U+0B99 U+0BCD,ṅ,ng,ng,,Pure consonant = base letter ங + virama/pulli (்). Class: Mellinam.,Pope consonant table; Unicode Tamil chart
+ta247-015,15,Mei consonant,3,,ச்,U+0B9A U+0BCD,c,ch,ch / s,,Pure consonant = base letter ச + virama/pulli (்). Class: Vallinam.,Pope consonant table; Unicode Tamil chart
+ta247-016,16,Mei consonant,4,,ஞ்,U+0B9E U+0BCD,ñ,nj,nj,,Pure consonant = base letter ஞ + virama/pulli (்). Class: Mellinam.,Pope consonant table; Unicode Tamil chart
+ta247-017,17,Mei consonant,5,,ட்,U+0B9F U+0BCD,ṭ,T,t / d,,Pure consonant = base letter ட + virama/pulli (்). Class: Vallinam.,Pope consonant table; Unicode Tamil chart
+ta247-018,18,Mei consonant,6,,ண்,U+0BA3 U+0BCD,ṇ,N,n,,Pure consonant = base letter ண + virama/pulli (்). Class: Mellinam.,Pope consonant table; Unicode Tamil chart
+ta247-019,19,Mei consonant,7,,த்,U+0BA4 U+0BCD,t,th,th / dh,,Pure consonant = base letter த + virama/pulli (்). Class: Vallinam.,Pope consonant table; Unicode Tamil chart
+ta247-020,20,Mei consonant,8,,ந்,U+0BA8 U+0BCD,n,n,n,,Pure consonant = base letter ந + virama/pulli (்). Class: Mellinam.,Pope consonant table; Unicode Tamil chart
+ta247-021,21,Mei consonant,9,,ப்,U+0BAA U+0BCD,p,p,p / b,,Pure consonant = base letter ப + virama/pulli (்). Class: Vallinam.,Pope consonant table; Unicode Tamil chart
+ta247-022,22,Mei consonant,10,,ம்,U+0BAE U+0BCD,m,m,m,,Pure consonant = base letter ம + virama/pulli (்). Class: Mellinam.,Pope consonant table; Unicode Tamil chart
+ta247-023,23,Mei consonant,11,,ய்,U+0BAF U+0BCD,y,y,y,,Pure consonant = base letter ய + virama/pulli (்). Class: Idaiyinam.,Pope consonant table; Unicode Tamil chart
+ta247-024,24,Mei consonant,12,,ர்,U+0BB0 U+0BCD,r,r,r,,Pure consonant = base letter ர + virama/pulli (்). Class: Idaiyinam.,Pope consonant table; Unicode Tamil chart
+ta247-025,25,Mei consonant,13,,ல்,U+0BB2 U+0BCD,l,l,l,,Pure consonant = base letter ல + virama/pulli (்). Class: Idaiyinam.,Pope consonant table; Unicode Tamil chart
+ta247-026,26,Mei consonant,14,,வ்,U+0BB5 U+0BCD,v,v,v / w,,Pure consonant = base letter வ + virama/pulli (்). Class: Idaiyinam.,Pope consonant table; Unicode Tamil chart
+ta247-027,27,Mei consonant,15,,ழ்,U+0BB4 U+0BCD,ḻ,zh,zh,,Pure consonant = base letter ழ + virama/pulli (்). Class: Idaiyinam.,Pope consonant table; Unicode Tamil chart
+ta247-028,28,Mei consonant,16,,ள்,U+0BB3 U+0BCD,ḷ,L,L / lh,,Pure consonant = base letter ள + virama/pulli (்). Class: Idaiyinam.,Pope consonant table; Unicode Tamil chart
+ta247-029,29,Mei consonant,17,,ற்,U+0BB1 U+0BCD,ṟ,R,r / rr / tr,,Pure consonant = base letter ற + virama/pulli (்). Class: Vallinam.,Pope consonant table; Unicode Tamil chart
+ta247-030,30,Mei consonant,18,,ன்,U+0BA9 U+0BCD,ṉ,n2,n,,Pure consonant = base letter ன + virama/pulli (்). Class: Mellinam.,Pope consonant table; Unicode Tamil chart
+ta247-031,31,Uyirmei CV,1,1,க,U+0B95,ka,ka,ka,,Uyirmei: க் + அ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-032,32,Uyirmei CV,1,2,கா,U+0B95 U+0BBE,kā,kaa,kaa,,Uyirmei: க் + ஆ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-033,33,Uyirmei CV,1,3,கி,U+0B95 U+0BBF,ki,ki,ki,,Uyirmei: க் + இ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-034,34,Uyirmei CV,1,4,கீ,U+0B95 U+0BC0,kī,kii,kee,,Uyirmei: க் + ஈ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-035,35,Uyirmei CV,1,5,கு,U+0B95 U+0BC1,ku,ku,ku,,Uyirmei: க் + உ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-036,36,Uyirmei CV,1,6,கூ,U+0B95 U+0BC2,kū,kuu,koo,,Uyirmei: க் + ஊ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-037,37,Uyirmei CV,1,7,கெ,U+0B95 U+0BC6,ke,ke,ke,,Uyirmei: க் + எ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-038,38,Uyirmei CV,1,8,கே,U+0B95 U+0BC7,kē,kee,kae,,Uyirmei: க் + ஏ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-039,39,Uyirmei CV,1,9,கை,U+0B95 U+0BC8,kai,kai,kai,,Uyirmei: க் + ஐ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-040,40,Uyirmei CV,1,10,கொ,U+0B95 U+0BCA,ko,ko,ko,,Uyirmei: க் + ஒ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-041,41,Uyirmei CV,1,11,கோ,U+0B95 U+0BCB,kō,koo,koh,,Uyirmei: க் + ஓ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-042,42,Uyirmei CV,1,12,கௌ,U+0B95 U+0BCC,kau,kau,kau,,Uyirmei: க் + ஔ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-043,43,Uyirmei CV,2,1,ங,U+0B99,ṅa,nga,nga,,Uyirmei: ங் + அ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-044,44,Uyirmei CV,2,2,ஙா,U+0B99 U+0BBE,ṅā,ngaa,ngaa,,Uyirmei: ங் + ஆ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-045,45,Uyirmei CV,2,3,ஙி,U+0B99 U+0BBF,ṅi,ngi,ngi,,Uyirmei: ங் + இ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-046,46,Uyirmei CV,2,4,ஙீ,U+0B99 U+0BC0,ṅī,ngii,ngee,,Uyirmei: ங் + ஈ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-047,47,Uyirmei CV,2,5,ஙு,U+0B99 U+0BC1,ṅu,ngu,ngu,,Uyirmei: ங் + உ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-048,48,Uyirmei CV,2,6,ஙூ,U+0B99 U+0BC2,ṅū,nguu,ngoo,,Uyirmei: ங் + ஊ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-049,49,Uyirmei CV,2,7,ஙெ,U+0B99 U+0BC6,ṅe,nge,nge,,Uyirmei: ங் + எ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-050,50,Uyirmei CV,2,8,ஙே,U+0B99 U+0BC7,ṅē,ngee,ngae,,Uyirmei: ங் + ஏ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-051,51,Uyirmei CV,2,9,ஙை,U+0B99 U+0BC8,ṅai,ngai,ngai,,Uyirmei: ங் + ஐ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-052,52,Uyirmei CV,2,10,ஙொ,U+0B99 U+0BCA,ṅo,ngo,ngo,,Uyirmei: ங் + ஒ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-053,53,Uyirmei CV,2,11,ஙோ,U+0B99 U+0BCB,ṅō,ngoo,ngoh,,Uyirmei: ங் + ஓ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-054,54,Uyirmei CV,2,12,ஙௌ,U+0B99 U+0BCC,ṅau,ngau,ngau,,Uyirmei: ங் + ஔ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-055,55,Uyirmei CV,3,1,ச,U+0B9A,ca,cha,cha,,Uyirmei: ச் + அ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-056,56,Uyirmei CV,3,2,சா,U+0B9A U+0BBE,cā,chaa,chaa,,Uyirmei: ச் + ஆ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-057,57,Uyirmei CV,3,3,சி,U+0B9A U+0BBF,ci,chi,chi,,Uyirmei: ச் + இ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-058,58,Uyirmei CV,3,4,சீ,U+0B9A U+0BC0,cī,chii,chee,,Uyirmei: ச் + ஈ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-059,59,Uyirmei CV,3,5,சு,U+0B9A U+0BC1,cu,chu,chu,,Uyirmei: ச் + உ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-060,60,Uyirmei CV,3,6,சூ,U+0B9A U+0BC2,cū,chuu,choo,,Uyirmei: ச் + ஊ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-061,61,Uyirmei CV,3,7,செ,U+0B9A U+0BC6,ce,che,che,,Uyirmei: ச் + எ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-062,62,Uyirmei CV,3,8,சே,U+0B9A U+0BC7,cē,chee,chae,,Uyirmei: ச் + ஏ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-063,63,Uyirmei CV,3,9,சை,U+0B9A U+0BC8,cai,chai,chai,,Uyirmei: ச் + ஐ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-064,64,Uyirmei CV,3,10,சொ,U+0B9A U+0BCA,co,cho,cho,,Uyirmei: ச் + ஒ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-065,65,Uyirmei CV,3,11,சோ,U+0B9A U+0BCB,cō,choo,choh,,Uyirmei: ச் + ஓ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-066,66,Uyirmei CV,3,12,சௌ,U+0B9A U+0BCC,cau,chau,chau,,Uyirmei: ச் + ஔ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-067,67,Uyirmei CV,4,1,ஞ,U+0B9E,ña,nja,nja,,Uyirmei: ஞ் + அ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-068,68,Uyirmei CV,4,2,ஞா,U+0B9E U+0BBE,ñā,njaa,njaa,,Uyirmei: ஞ் + ஆ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-069,69,Uyirmei CV,4,3,ஞி,U+0B9E U+0BBF,ñi,nji,nji,,Uyirmei: ஞ் + இ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-070,70,Uyirmei CV,4,4,ஞீ,U+0B9E U+0BC0,ñī,njii,njee,,Uyirmei: ஞ் + ஈ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-071,71,Uyirmei CV,4,5,ஞு,U+0B9E U+0BC1,ñu,nju,nju,,Uyirmei: ஞ் + உ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-072,72,Uyirmei CV,4,6,ஞூ,U+0B9E U+0BC2,ñū,njuu,njoo,,Uyirmei: ஞ் + ஊ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-073,73,Uyirmei CV,4,7,ஞெ,U+0B9E U+0BC6,ñe,nje,nje,,Uyirmei: ஞ் + எ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-074,74,Uyirmei CV,4,8,ஞே,U+0B9E U+0BC7,ñē,njee,njae,,Uyirmei: ஞ் + ஏ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-075,75,Uyirmei CV,4,9,ஞை,U+0B9E U+0BC8,ñai,njai,njai,,Uyirmei: ஞ் + ஐ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-076,76,Uyirmei CV,4,10,ஞொ,U+0B9E U+0BCA,ño,njo,njo,,Uyirmei: ஞ் + ஒ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-077,77,Uyirmei CV,4,11,ஞோ,U+0B9E U+0BCB,ñō,njoo,njoh,,Uyirmei: ஞ் + ஓ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-078,78,Uyirmei CV,4,12,ஞௌ,U+0B9E U+0BCC,ñau,njau,njau,,Uyirmei: ஞ் + ஔ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-079,79,Uyirmei CV,5,1,ட,U+0B9F,ṭa,Ta,ta,,Uyirmei: ட் + அ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-080,80,Uyirmei CV,5,2,டா,U+0B9F U+0BBE,ṭā,Taa,taa,,Uyirmei: ட் + ஆ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-081,81,Uyirmei CV,5,3,டி,U+0B9F U+0BBF,ṭi,Ti,ti,,Uyirmei: ட் + இ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-082,82,Uyirmei CV,5,4,டீ,U+0B9F U+0BC0,ṭī,Tii,tee,,Uyirmei: ட் + ஈ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-083,83,Uyirmei CV,5,5,டு,U+0B9F U+0BC1,ṭu,Tu,tu,,Uyirmei: ட் + உ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-084,84,Uyirmei CV,5,6,டூ,U+0B9F U+0BC2,ṭū,Tuu,too,,Uyirmei: ட் + ஊ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-085,85,Uyirmei CV,5,7,டெ,U+0B9F U+0BC6,ṭe,Te,te,,Uyirmei: ட் + எ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-086,86,Uyirmei CV,5,8,டே,U+0B9F U+0BC7,ṭē,Tee,tae,,Uyirmei: ட் + ஏ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-087,87,Uyirmei CV,5,9,டை,U+0B9F U+0BC8,ṭai,Tai,tai,,Uyirmei: ட் + ஐ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-088,88,Uyirmei CV,5,10,டொ,U+0B9F U+0BCA,ṭo,To,to,,Uyirmei: ட் + ஒ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-089,89,Uyirmei CV,5,11,டோ,U+0B9F U+0BCB,ṭō,Too,toh,,Uyirmei: ட் + ஓ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-090,90,Uyirmei CV,5,12,டௌ,U+0B9F U+0BCC,ṭau,Tau,tau,,Uyirmei: ட் + ஔ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-091,91,Uyirmei CV,6,1,ண,U+0BA3,ṇa,Na,na,,Uyirmei: ண் + அ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-092,92,Uyirmei CV,6,2,ணா,U+0BA3 U+0BBE,ṇā,Naa,naa,,Uyirmei: ண் + ஆ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-093,93,Uyirmei CV,6,3,ணி,U+0BA3 U+0BBF,ṇi,Ni,ni,,Uyirmei: ண் + இ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-094,94,Uyirmei CV,6,4,ணீ,U+0BA3 U+0BC0,ṇī,Nii,nee,,Uyirmei: ண் + ஈ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-095,95,Uyirmei CV,6,5,ணு,U+0BA3 U+0BC1,ṇu,Nu,nu,,Uyirmei: ண் + உ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-096,96,Uyirmei CV,6,6,ணூ,U+0BA3 U+0BC2,ṇū,Nuu,noo,,Uyirmei: ண் + ஊ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-097,97,Uyirmei CV,6,7,ணெ,U+0BA3 U+0BC6,ṇe,Ne,ne,,Uyirmei: ண் + எ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-098,98,Uyirmei CV,6,8,ணே,U+0BA3 U+0BC7,ṇē,Nee,nae,,Uyirmei: ண் + ஏ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-099,99,Uyirmei CV,6,9,ணை,U+0BA3 U+0BC8,ṇai,Nai,nai,,Uyirmei: ண் + ஐ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-100,100,Uyirmei CV,6,10,ணொ,U+0BA3 U+0BCA,ṇo,No,no,,Uyirmei: ண் + ஒ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-101,101,Uyirmei CV,6,11,ணோ,U+0BA3 U+0BCB,ṇō,Noo,noh,,Uyirmei: ண் + ஓ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-102,102,Uyirmei CV,6,12,ணௌ,U+0BA3 U+0BCC,ṇau,Nau,nau,,Uyirmei: ண் + ஔ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-103,103,Uyirmei CV,7,1,த,U+0BA4,ta,tha,tha,,Uyirmei: த் + அ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-104,104,Uyirmei CV,7,2,தா,U+0BA4 U+0BBE,tā,thaa,thaa,,Uyirmei: த் + ஆ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-105,105,Uyirmei CV,7,3,தி,U+0BA4 U+0BBF,ti,thi,thi,,Uyirmei: த் + இ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-106,106,Uyirmei CV,7,4,தீ,U+0BA4 U+0BC0,tī,thii,thee,,Uyirmei: த் + ஈ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-107,107,Uyirmei CV,7,5,து,U+0BA4 U+0BC1,tu,thu,thu,,Uyirmei: த் + உ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-108,108,Uyirmei CV,7,6,தூ,U+0BA4 U+0BC2,tū,thuu,thoo,,Uyirmei: த் + ஊ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-109,109,Uyirmei CV,7,7,தெ,U+0BA4 U+0BC6,te,the,the,,Uyirmei: த் + எ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-110,110,Uyirmei CV,7,8,தே,U+0BA4 U+0BC7,tē,thee,thae,,Uyirmei: த் + ஏ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-111,111,Uyirmei CV,7,9,தை,U+0BA4 U+0BC8,tai,thai,thai,,Uyirmei: த் + ஐ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-112,112,Uyirmei CV,7,10,தொ,U+0BA4 U+0BCA,to,tho,tho,,Uyirmei: த் + ஒ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-113,113,Uyirmei CV,7,11,தோ,U+0BA4 U+0BCB,tō,thoo,thoh,,Uyirmei: த் + ஓ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-114,114,Uyirmei CV,7,12,தௌ,U+0BA4 U+0BCC,tau,thau,thau,,Uyirmei: த் + ஔ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-115,115,Uyirmei CV,8,1,ந,U+0BA8,na,na,na,,Uyirmei: ந் + அ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-116,116,Uyirmei CV,8,2,நா,U+0BA8 U+0BBE,nā,naa,naa,,Uyirmei: ந் + ஆ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-117,117,Uyirmei CV,8,3,நி,U+0BA8 U+0BBF,ni,ni,ni,,Uyirmei: ந் + இ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-118,118,Uyirmei CV,8,4,நீ,U+0BA8 U+0BC0,nī,nii,nee,,Uyirmei: ந் + ஈ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-119,119,Uyirmei CV,8,5,நு,U+0BA8 U+0BC1,nu,nu,nu,,Uyirmei: ந் + உ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-120,120,Uyirmei CV,8,6,நூ,U+0BA8 U+0BC2,nū,nuu,noo,,Uyirmei: ந் + ஊ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-121,121,Uyirmei CV,8,7,நெ,U+0BA8 U+0BC6,ne,ne,ne,,Uyirmei: ந் + எ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-122,122,Uyirmei CV,8,8,நே,U+0BA8 U+0BC7,nē,nee,nae,,Uyirmei: ந் + ஏ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-123,123,Uyirmei CV,8,9,நை,U+0BA8 U+0BC8,nai,nai,nai,,Uyirmei: ந் + ஐ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-124,124,Uyirmei CV,8,10,நொ,U+0BA8 U+0BCA,no,no,no,,Uyirmei: ந் + ஒ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-125,125,Uyirmei CV,8,11,நோ,U+0BA8 U+0BCB,nō,noo,noh,,Uyirmei: ந் + ஓ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-126,126,Uyirmei CV,8,12,நௌ,U+0BA8 U+0BCC,nau,nau,nau,,Uyirmei: ந் + ஔ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-127,127,Uyirmei CV,9,1,ப,U+0BAA,pa,pa,pa,,Uyirmei: ப் + அ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-128,128,Uyirmei CV,9,2,பா,U+0BAA U+0BBE,pā,paa,paa,,Uyirmei: ப் + ஆ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-129,129,Uyirmei CV,9,3,பி,U+0BAA U+0BBF,pi,pi,pi,,Uyirmei: ப் + இ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-130,130,Uyirmei CV,9,4,பீ,U+0BAA U+0BC0,pī,pii,pee,,Uyirmei: ப் + ஈ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-131,131,Uyirmei CV,9,5,பு,U+0BAA U+0BC1,pu,pu,pu,,Uyirmei: ப் + உ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-132,132,Uyirmei CV,9,6,பூ,U+0BAA U+0BC2,pū,puu,poo,,Uyirmei: ப் + ஊ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-133,133,Uyirmei CV,9,7,பெ,U+0BAA U+0BC6,pe,pe,pe,,Uyirmei: ப் + எ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-134,134,Uyirmei CV,9,8,பே,U+0BAA U+0BC7,pē,pee,pae,,Uyirmei: ப் + ஏ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-135,135,Uyirmei CV,9,9,பை,U+0BAA U+0BC8,pai,pai,pai,,Uyirmei: ப் + ஐ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-136,136,Uyirmei CV,9,10,பொ,U+0BAA U+0BCA,po,po,po,,Uyirmei: ப் + ஒ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-137,137,Uyirmei CV,9,11,போ,U+0BAA U+0BCB,pō,poo,poh,,Uyirmei: ப் + ஓ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-138,138,Uyirmei CV,9,12,பௌ,U+0BAA U+0BCC,pau,pau,pau,,Uyirmei: ப் + ஔ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-139,139,Uyirmei CV,10,1,ம,U+0BAE,ma,ma,ma,,Uyirmei: ம் + அ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-140,140,Uyirmei CV,10,2,மா,U+0BAE U+0BBE,mā,maa,maa,,Uyirmei: ம் + ஆ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-141,141,Uyirmei CV,10,3,மி,U+0BAE U+0BBF,mi,mi,mi,,Uyirmei: ம் + இ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-142,142,Uyirmei CV,10,4,மீ,U+0BAE U+0BC0,mī,mii,mee,,Uyirmei: ம் + ஈ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-143,143,Uyirmei CV,10,5,மு,U+0BAE U+0BC1,mu,mu,mu,,Uyirmei: ம் + உ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-144,144,Uyirmei CV,10,6,மூ,U+0BAE U+0BC2,mū,muu,moo,,Uyirmei: ம் + ஊ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-145,145,Uyirmei CV,10,7,மெ,U+0BAE U+0BC6,me,me,me,,Uyirmei: ம் + எ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-146,146,Uyirmei CV,10,8,மே,U+0BAE U+0BC7,mē,mee,mae,,Uyirmei: ம் + ஏ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-147,147,Uyirmei CV,10,9,மை,U+0BAE U+0BC8,mai,mai,mai,,Uyirmei: ம் + ஐ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-148,148,Uyirmei CV,10,10,மொ,U+0BAE U+0BCA,mo,mo,mo,,Uyirmei: ம் + ஒ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-149,149,Uyirmei CV,10,11,மோ,U+0BAE U+0BCB,mō,moo,moh,,Uyirmei: ம் + ஓ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-150,150,Uyirmei CV,10,12,மௌ,U+0BAE U+0BCC,mau,mau,mau,,Uyirmei: ம் + ஔ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-151,151,Uyirmei CV,11,1,ய,U+0BAF,ya,ya,ya,,Uyirmei: ய் + அ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-152,152,Uyirmei CV,11,2,யா,U+0BAF U+0BBE,yā,yaa,yaa,,Uyirmei: ய் + ஆ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-153,153,Uyirmei CV,11,3,யி,U+0BAF U+0BBF,yi,yi,yi,,Uyirmei: ய் + இ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-154,154,Uyirmei CV,11,4,யீ,U+0BAF U+0BC0,yī,yii,yee,,Uyirmei: ய் + ஈ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-155,155,Uyirmei CV,11,5,யு,U+0BAF U+0BC1,yu,yu,yu,,Uyirmei: ய் + உ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-156,156,Uyirmei CV,11,6,யூ,U+0BAF U+0BC2,yū,yuu,yoo,,Uyirmei: ய் + ஊ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-157,157,Uyirmei CV,11,7,யெ,U+0BAF U+0BC6,ye,ye,ye,,Uyirmei: ய் + எ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-158,158,Uyirmei CV,11,8,யே,U+0BAF U+0BC7,yē,yee,yae,,Uyirmei: ய் + ஏ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-159,159,Uyirmei CV,11,9,யை,U+0BAF U+0BC8,yai,yai,yai,,Uyirmei: ய் + ஐ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-160,160,Uyirmei CV,11,10,யொ,U+0BAF U+0BCA,yo,yo,yo,,Uyirmei: ய் + ஒ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-161,161,Uyirmei CV,11,11,யோ,U+0BAF U+0BCB,yō,yoo,yoh,,Uyirmei: ய் + ஓ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-162,162,Uyirmei CV,11,12,யௌ,U+0BAF U+0BCC,yau,yau,yau,,Uyirmei: ய் + ஔ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-163,163,Uyirmei CV,12,1,ர,U+0BB0,ra,ra,ra,,Uyirmei: ர் + அ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-164,164,Uyirmei CV,12,2,ரா,U+0BB0 U+0BBE,rā,raa,raa,,Uyirmei: ர் + ஆ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-165,165,Uyirmei CV,12,3,ரி,U+0BB0 U+0BBF,ri,ri,ri,,Uyirmei: ர் + இ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-166,166,Uyirmei CV,12,4,ரீ,U+0BB0 U+0BC0,rī,rii,ree,,Uyirmei: ர் + ஈ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-167,167,Uyirmei CV,12,5,ரு,U+0BB0 U+0BC1,ru,ru,ru,,Uyirmei: ர் + உ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-168,168,Uyirmei CV,12,6,ரூ,U+0BB0 U+0BC2,rū,ruu,roo,,Uyirmei: ர் + ஊ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-169,169,Uyirmei CV,12,7,ரெ,U+0BB0 U+0BC6,re,re,re,,Uyirmei: ர் + எ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-170,170,Uyirmei CV,12,8,ரே,U+0BB0 U+0BC7,rē,ree,rae,,Uyirmei: ர் + ஏ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-171,171,Uyirmei CV,12,9,ரை,U+0BB0 U+0BC8,rai,rai,rai,,Uyirmei: ர் + ஐ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-172,172,Uyirmei CV,12,10,ரொ,U+0BB0 U+0BCA,ro,ro,ro,,Uyirmei: ர் + ஒ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-173,173,Uyirmei CV,12,11,ரோ,U+0BB0 U+0BCB,rō,roo,roh,,Uyirmei: ர் + ஓ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-174,174,Uyirmei CV,12,12,ரௌ,U+0BB0 U+0BCC,rau,rau,rau,,Uyirmei: ர் + ஔ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-175,175,Uyirmei CV,13,1,ல,U+0BB2,la,la,la,,Uyirmei: ல் + அ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-176,176,Uyirmei CV,13,2,லா,U+0BB2 U+0BBE,lā,laa,laa,,Uyirmei: ல் + ஆ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-177,177,Uyirmei CV,13,3,லி,U+0BB2 U+0BBF,li,li,li,,Uyirmei: ல் + இ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-178,178,Uyirmei CV,13,4,லீ,U+0BB2 U+0BC0,lī,lii,lee,,Uyirmei: ல் + ஈ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-179,179,Uyirmei CV,13,5,லு,U+0BB2 U+0BC1,lu,lu,lu,,Uyirmei: ல் + உ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-180,180,Uyirmei CV,13,6,லூ,U+0BB2 U+0BC2,lū,luu,loo,,Uyirmei: ல் + ஊ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-181,181,Uyirmei CV,13,7,லெ,U+0BB2 U+0BC6,le,le,le,,Uyirmei: ல் + எ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-182,182,Uyirmei CV,13,8,லே,U+0BB2 U+0BC7,lē,lee,lae,,Uyirmei: ல் + ஏ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-183,183,Uyirmei CV,13,9,லை,U+0BB2 U+0BC8,lai,lai,lai,,Uyirmei: ல் + ஐ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-184,184,Uyirmei CV,13,10,லொ,U+0BB2 U+0BCA,lo,lo,lo,,Uyirmei: ல் + ஒ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-185,185,Uyirmei CV,13,11,லோ,U+0BB2 U+0BCB,lō,loo,loh,,Uyirmei: ல் + ஓ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-186,186,Uyirmei CV,13,12,லௌ,U+0BB2 U+0BCC,lau,lau,lau,,Uyirmei: ல் + ஔ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-187,187,Uyirmei CV,14,1,வ,U+0BB5,va,va,va,,Uyirmei: வ் + அ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-188,188,Uyirmei CV,14,2,வா,U+0BB5 U+0BBE,vā,vaa,vaa,,Uyirmei: வ் + ஆ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-189,189,Uyirmei CV,14,3,வி,U+0BB5 U+0BBF,vi,vi,vi,,Uyirmei: வ் + இ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-190,190,Uyirmei CV,14,4,வீ,U+0BB5 U+0BC0,vī,vii,vee,,Uyirmei: வ் + ஈ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-191,191,Uyirmei CV,14,5,வு,U+0BB5 U+0BC1,vu,vu,vu,,Uyirmei: வ் + உ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-192,192,Uyirmei CV,14,6,வூ,U+0BB5 U+0BC2,vū,vuu,voo,,Uyirmei: வ் + ஊ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-193,193,Uyirmei CV,14,7,வெ,U+0BB5 U+0BC6,ve,ve,ve,,Uyirmei: வ் + எ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-194,194,Uyirmei CV,14,8,வே,U+0BB5 U+0BC7,vē,vee,vae,,Uyirmei: வ் + ஏ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-195,195,Uyirmei CV,14,9,வை,U+0BB5 U+0BC8,vai,vai,vai,,Uyirmei: வ் + ஐ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-196,196,Uyirmei CV,14,10,வொ,U+0BB5 U+0BCA,vo,vo,vo,,Uyirmei: வ் + ஒ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-197,197,Uyirmei CV,14,11,வோ,U+0BB5 U+0BCB,vō,voo,voh,,Uyirmei: வ் + ஓ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-198,198,Uyirmei CV,14,12,வௌ,U+0BB5 U+0BCC,vau,vau,vau,,Uyirmei: வ் + ஔ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-199,199,Uyirmei CV,15,1,ழ,U+0BB4,ḻa,zha,zha,,Uyirmei: ழ் + அ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-200,200,Uyirmei CV,15,2,ழா,U+0BB4 U+0BBE,ḻā,zhaa,zhaa,,Uyirmei: ழ் + ஆ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-201,201,Uyirmei CV,15,3,ழி,U+0BB4 U+0BBF,ḻi,zhi,zhi,,Uyirmei: ழ் + இ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-202,202,Uyirmei CV,15,4,ழீ,U+0BB4 U+0BC0,ḻī,zhii,zhee,,Uyirmei: ழ் + ஈ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-203,203,Uyirmei CV,15,5,ழு,U+0BB4 U+0BC1,ḻu,zhu,zhu,,Uyirmei: ழ் + உ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-204,204,Uyirmei CV,15,6,ழூ,U+0BB4 U+0BC2,ḻū,zhuu,zhoo,,Uyirmei: ழ் + ஊ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-205,205,Uyirmei CV,15,7,ழெ,U+0BB4 U+0BC6,ḻe,zhe,zhe,,Uyirmei: ழ் + எ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-206,206,Uyirmei CV,15,8,ழே,U+0BB4 U+0BC7,ḻē,zhee,zhae,,Uyirmei: ழ் + ஏ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-207,207,Uyirmei CV,15,9,ழை,U+0BB4 U+0BC8,ḻai,zhai,zhai,,Uyirmei: ழ் + ஐ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-208,208,Uyirmei CV,15,10,ழொ,U+0BB4 U+0BCA,ḻo,zho,zho,,Uyirmei: ழ் + ஒ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-209,209,Uyirmei CV,15,11,ழோ,U+0BB4 U+0BCB,ḻō,zhoo,zhoh,,Uyirmei: ழ் + ஓ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-210,210,Uyirmei CV,15,12,ழௌ,U+0BB4 U+0BCC,ḻau,zhau,zhau,,Uyirmei: ழ் + ஔ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-211,211,Uyirmei CV,16,1,ள,U+0BB3,ḷa,La,La,,Uyirmei: ள் + அ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-212,212,Uyirmei CV,16,2,ளா,U+0BB3 U+0BBE,ḷā,Laa,Laa,,Uyirmei: ள் + ஆ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-213,213,Uyirmei CV,16,3,ளி,U+0BB3 U+0BBF,ḷi,Li,Li,,Uyirmei: ள் + இ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-214,214,Uyirmei CV,16,4,ளீ,U+0BB3 U+0BC0,ḷī,Lii,Lee,,Uyirmei: ள் + ஈ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-215,215,Uyirmei CV,16,5,ளு,U+0BB3 U+0BC1,ḷu,Lu,Lu,,Uyirmei: ள் + உ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-216,216,Uyirmei CV,16,6,ளூ,U+0BB3 U+0BC2,ḷū,Luu,Loo,,Uyirmei: ள் + ஊ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-217,217,Uyirmei CV,16,7,ளெ,U+0BB3 U+0BC6,ḷe,Le,Le,,Uyirmei: ள் + எ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-218,218,Uyirmei CV,16,8,ளே,U+0BB3 U+0BC7,ḷē,Lee,Lae,,Uyirmei: ள் + ஏ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-219,219,Uyirmei CV,16,9,ளை,U+0BB3 U+0BC8,ḷai,Lai,Lai,,Uyirmei: ள் + ஐ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-220,220,Uyirmei CV,16,10,ளொ,U+0BB3 U+0BCA,ḷo,Lo,Lo,,Uyirmei: ள் + ஒ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-221,221,Uyirmei CV,16,11,ளோ,U+0BB3 U+0BCB,ḷō,Loo,Loh,,Uyirmei: ள் + ஓ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-222,222,Uyirmei CV,16,12,ளௌ,U+0BB3 U+0BCC,ḷau,Lau,Lau,,Uyirmei: ள் + ஔ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-223,223,Uyirmei CV,17,1,ற,U+0BB1,ṟa,Ra,ra,,Uyirmei: ற் + அ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-224,224,Uyirmei CV,17,2,றா,U+0BB1 U+0BBE,ṟā,Raa,raa,,Uyirmei: ற் + ஆ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-225,225,Uyirmei CV,17,3,றி,U+0BB1 U+0BBF,ṟi,Ri,ri,,Uyirmei: ற் + இ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-226,226,Uyirmei CV,17,4,றீ,U+0BB1 U+0BC0,ṟī,Rii,ree,,Uyirmei: ற் + ஈ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-227,227,Uyirmei CV,17,5,று,U+0BB1 U+0BC1,ṟu,Ru,ru,,Uyirmei: ற் + உ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-228,228,Uyirmei CV,17,6,றூ,U+0BB1 U+0BC2,ṟū,Ruu,roo,,Uyirmei: ற் + ஊ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-229,229,Uyirmei CV,17,7,றெ,U+0BB1 U+0BC6,ṟe,Re,re,,Uyirmei: ற் + எ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-230,230,Uyirmei CV,17,8,றே,U+0BB1 U+0BC7,ṟē,Ree,rae,,Uyirmei: ற் + ஏ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-231,231,Uyirmei CV,17,9,றை,U+0BB1 U+0BC8,ṟai,Rai,rai,,Uyirmei: ற் + ஐ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-232,232,Uyirmei CV,17,10,றொ,U+0BB1 U+0BCA,ṟo,Ro,ro,,Uyirmei: ற் + ஒ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-233,233,Uyirmei CV,17,11,றோ,U+0BB1 U+0BCB,ṟō,Roo,roh,,Uyirmei: ற் + ஓ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-234,234,Uyirmei CV,17,12,றௌ,U+0BB1 U+0BCC,ṟau,Rau,rau,,Uyirmei: ற் + ஔ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-235,235,Uyirmei CV,18,1,ன,U+0BA9,ṉa,n2a,na,,Uyirmei: ன் + அ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-236,236,Uyirmei CV,18,2,னா,U+0BA9 U+0BBE,ṉā,n2aa,naa,,Uyirmei: ன் + ஆ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-237,237,Uyirmei CV,18,3,னி,U+0BA9 U+0BBF,ṉi,n2i,ni,,Uyirmei: ன் + இ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-238,238,Uyirmei CV,18,4,னீ,U+0BA9 U+0BC0,ṉī,n2ii,nee,,Uyirmei: ன் + ஈ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-239,239,Uyirmei CV,18,5,னு,U+0BA9 U+0BC1,ṉu,n2u,nu,,Uyirmei: ன் + உ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-240,240,Uyirmei CV,18,6,னூ,U+0BA9 U+0BC2,ṉū,n2uu,noo,,Uyirmei: ன் + ஊ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-241,241,Uyirmei CV,18,7,னெ,U+0BA9 U+0BC6,ṉe,n2e,ne,,Uyirmei: ன் + எ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-242,242,Uyirmei CV,18,8,னே,U+0BA9 U+0BC7,ṉē,n2ee,nae,,Uyirmei: ன் + ஏ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-243,243,Uyirmei CV,18,9,னை,U+0BA9 U+0BC8,ṉai,n2ai,nai,,Uyirmei: ன் + ஐ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-244,244,Uyirmei CV,18,10,னொ,U+0BA9 U+0BCA,ṉo,n2o,no,,Uyirmei: ன் + ஒ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-245,245,Uyirmei CV,18,11,னோ,U+0BA9 U+0BCB,ṉō,n2oo,noh,,Uyirmei: ன் + ஓ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-246,246,Uyirmei CV,18,12,னௌ,U+0BA9 U+0BCC,ṉau,n2au,nau,,Uyirmei: ன் + ஔ. ASCII strict preserves letter distinctions.,Generated from Tamil canonical vowel signs
+ta247-247,247,Aytham,,,ஃ,U+0B83,ḵ / ḥ,akh / ah,ah / akh,,Special Tamil sign; not part of the 12x18 uyirmei grid.,Unicode Tamil chart; Pope/Traditional Tamil alphabet counts

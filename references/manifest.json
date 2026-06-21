@@ -1,0 +1,53 @@
+{
+  "generated_at": "2026-06-21T15:23:49.645747+00:00",
+  "repositories": [
+    {
+      "name": "ambifusion",
+      "remote": "https://github.com/univ-esuty/ambifusion.git",
+      "commit": "a65e94037069cfc2cf4085ee1d741f50718174eb",
+      "license_file": "references/ambifusion/LICENSE"
+    },
+    {
+      "name": "ambifusion2",
+      "remote": "https://github.com/univ-esuty/ambifusion2.git",
+      "commit": "57949ce92eeaab637eaa1d813dace9498349fd14",
+      "license_file": "references/ambifusion2/LICENSE"
+    },
+    {
+      "name": "AmbigramGenerator-2CAT",
+      "remote": "https://github.com/2CATteam/AmbigramGenerator.git",
+      "commit": "a9f2a9d0882484d7699314934cb5b831a31a57a5",
+      "license_file": "references/AmbigramGenerator-2CAT/LICENSE.txt"
+    },
+    {
+      "name": "Glyph-Generator",
+      "remote": "https://github.com/MarkMakies/Glyph-Generator.git",
+      "commit": "476ddfbf098166d0021ca3979ad2ab016c0a322c",
+      "license_file": "references/Glyph-Generator/LICENSE"
+    },
+    {
+      "name": "OpenKB",
+      "remote": "https://github.com/VectifyAI/OpenKB.git",
+      "commit": "a65b612f73f2d165955ca812919b3cdd91a08e0c",
+      "license_file": "references/OpenKB/LICENSE"
+    },
+    {
+      "name": "tamil-nlp-catalog",
+      "remote": "https://github.com/narVidhai/tamil-nlp-catalog.git",
+      "commit": "bb2dde46e3442c18d7cc90ea6edb9ae31e364ac7",
+      "license_file": null
+    },
+    {
+      "name": "tamil_ocr",
+      "remote": "https://github.com/gnana70/tamil_ocr.git",
+      "commit": "7f1e79326c873e1b9e8174b03ea768862c491d54",
+      "license_file": "references/tamil_ocr/LICENSE"
+    },
+    {
+      "name": "thedressedmolerat-ambigenerator",
+      "remote": "https://github.com/TheDressedMoleRat/thedressedmolerat.github.io.git",
+      "commit": "323893bff2a4d58a9b776a1de24577746832627a",
+      "license_file": null
+    }
+  ]
+}

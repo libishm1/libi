@@ -1,0 +1,374 @@
+{
+  "schema_version": "1.0",
+  "template_id": "libi-li-variations",
+  "description": "A4 3x4 Libi glyph capture template with deterministic crop rectangles.",
+  "page_size_mm": [
+    210.0,
+    297.0
+  ],
+  "cells_per_page": 12,
+  "target_count": 12,
+  "page_count": 1,
+  "pages": [
+    {
+      "page_id": "LIBI-LI-VARIATIONS-P001",
+      "page_number": 1,
+      "page_size_mm": [
+        210.0,
+        297.0
+      ],
+      "marker_rects_mm": {
+        "top_left": [
+          5.0,
+          5.0,
+          8.0,
+          8.0
+        ],
+        "top_right": [
+          197.0,
+          5.0,
+          8.0,
+          8.0
+        ],
+        "bottom_left": [
+          5.0,
+          284.0,
+          8.0,
+          8.0
+        ],
+        "bottom_right": [
+          197.0,
+          284.0,
+          8.0,
+          8.0
+        ]
+      },
+      "cells": [
+        {
+          "cell_id": "LIBI-LI-VARIATIONS-P001-C01",
+          "target_id": "ta247-177",
+          "target_tamil": "லி",
+          "target_latin": "li",
+          "category": "Uyirmei CV",
+          "row": 1,
+          "column": 1,
+          "cell_rect_mm": [
+            12.0,
+            31.0,
+            62.0,
+            62.25
+          ],
+          "label_rect_mm": [
+            12.0,
+            31.0,
+            62.0,
+            10.0
+          ],
+          "drawing_rect_mm": [
+            16.0,
+            44.0,
+            54.0,
+            45.25
+          ]
+        },
+        {
+          "cell_id": "LIBI-LI-VARIATIONS-P001-C02",
+          "target_id": "ta247-177",
+          "target_tamil": "லி",
+          "target_latin": "li",
+          "category": "Uyirmei CV",
+          "row": 1,
+          "column": 2,
+          "cell_rect_mm": [
+            74.0,
+            31.0,
+            62.0,
+            62.25
+          ],
+          "label_rect_mm": [
+            74.0,
+            31.0,
+            62.0,
+            10.0
+          ],
+          "drawing_rect_mm": [
+            78.0,
+            44.0,
+            54.0,
+            45.25
+          ]
+        },
+        {
+          "cell_id": "LIBI-LI-VARIATIONS-P001-C03",
+          "target_id": "ta247-177",
+          "target_tamil": "லி",
+          "target_latin": "li",
+          "category": "Uyirmei CV",
+          "row": 1,
+          "column": 3,
+          "cell_rect_mm": [
+            136.0,
+            31.0,
+            62.0,
+            62.25
+          ],
+          "label_rect_mm": [
+            136.0,
+            31.0,
+            62.0,
+            10.0
+          ],
+          "drawing_rect_mm": [
+            140.0,
+            44.0,
+            54.0,
+            45.25
+          ]
+        },
+        {
+          "cell_id": "LIBI-LI-VARIATIONS-P001-C04",
+          "target_id": "ta247-177",
+          "target_tamil": "லி",
+          "target_latin": "li",
+          "category": "Uyirmei CV",
+          "row": 2,
+          "column": 1,
+          "cell_rect_mm": [
+            12.0,
+            93.25,
+            62.0,
+            62.25
+          ],
+          "label_rect_mm": [
+            12.0,
+            93.25,
+            62.0,
+            10.0
+          ],
+          "drawing_rect_mm": [
+            16.0,
+            106.25,
+            54.0,
+            45.25
+          ]
+        },
+        {
+          "cell_id": "LIBI-LI-VARIATIONS-P001-C05",
+          "target_id": "ta247-177",
+          "target_tamil": "லி",
+          "target_latin": "li",
+          "category": "Uyirmei CV",
+          "row": 2,
+          "column": 2,
+          "cell_rect_mm": [
+            74.0,
+            93.25,
+            62.0,
+            62.25
+          ],
+          "label_rect_mm": [
+            74.0,
+            93.25,
+            62.0,
+            10.0
+          ],
+          "drawing_rect_mm": [
+            78.0,
+            106.25,
+            54.0,
+            45.25
+          ]
+        },
+        {
+          "cell_id": "LIBI-LI-VARIATIONS-P001-C06",
+          "target_id": "ta247-177",
+          "target_tamil": "லி",
+          "target_latin": "li",
+          "category": "Uyirmei CV",
+          "row": 2,
+          "column": 3,
+          "cell_rect_mm": [
+            136.0,
+            93.25,
+            62.0,
+            62.25
+          ],
+          "label_rect_mm": [
+            136.0,
+            93.25,
+            62.0,
+            10.0
+          ],
+          "drawing_rect_mm": [
+            140.0,
+            106.25,
+            54.0,
+            45.25
+          ]
+        },
+        {
+          "cell_id": "LIBI-LI-VARIATIONS-P001-C07",
+          "target_id": "ta247-177",
+          "target_tamil": "லி",
+          "target_latin": "li",
+          "category": "Uyirmei CV",
+          "row": 3,
+          "column": 1,
+          "cell_rect_mm": [
+            12.0,
+            155.5,
+            62.0,
+            62.25
+          ],
+          "label_rect_mm": [
+            12.0,
+            155.5,
+            62.0,
+            10.0
+          ],
+          "drawing_rect_mm": [
+            16.0,
+            168.5,
+            54.0,
+            45.25
+          ]
+        },
+        {
+          "cell_id": "LIBI-LI-VARIATIONS-P001-C08",
+          "target_id": "ta247-177",
+          "target_tamil": "லி",
+          "target_latin": "li",
+          "category": "Uyirmei CV",
+          "row": 3,
+          "column": 2,
+          "cell_rect_mm": [
+            74.0,
+            155.5,
+            62.0,
+            62.25
+          ],
+          "label_rect_mm": [
+            74.0,
+            155.5,
+            62.0,
+            10.0
+          ],
+          "drawing_rect_mm": [
+            78.0,
+            168.5,
+            54.0,
+            45.25
+          ]
+        },
+        {
+          "cell_id": "LIBI-LI-VARIATIONS-P001-C09",
+          "target_id": "ta247-177",
+          "target_tamil": "லி",
+          "target_latin": "li",
+          "category": "Uyirmei CV",
+          "row": 3,
+          "column": 3,
+          "cell_rect_mm": [
+            136.0,
+            155.5,
+            62.0,
+            62.25
+          ],
+          "label_rect_mm": [
+            136.0,
+            155.5,
+            62.0,
+            10.0
+          ],
+          "drawing_rect_mm": [
+            140.0,
+            168.5,
+            54.0,
+            45.25
+          ]
+        },
+        {
+          "cell_id": "LIBI-LI-VARIATIONS-P001-C10",
+          "target_id": "ta247-177",
+          "target_tamil": "லி",
+          "target_latin": "li",
+          "category": "Uyirmei CV",
+          "row": 4,
+          "column": 1,
+          "cell_rect_mm": [
+            12.0,
+            217.75,
+            62.0,
+            62.25
+          ],
+          "label_rect_mm": [
+            12.0,
+            217.75,
+            62.0,
+            10.0
+          ],
+          "drawing_rect_mm": [
+            16.0,
+            230.75,
+            54.0,
+            45.25
+          ]
+        },
+        {
+          "cell_id": "LIBI-LI-VARIATIONS-P001-C11",
+          "target_id": "ta247-177",
+          "target_tamil": "லி",
+          "target_latin": "li",
+          "category": "Uyirmei CV",
+          "row": 4,
+          "column": 2,
+          "cell_rect_mm": [
+            74.0,
+            217.75,
+            62.0,
+            62.25
+          ],
+          "label_rect_mm": [
+            74.0,
+            217.75,
+            62.0,
+            10.0
+          ],
+          "drawing_rect_mm": [
+            78.0,
+            230.75,
+            54.0,
+            45.25
+          ]
+        },
+        {
+          "cell_id": "LIBI-LI-VARIATIONS-P001-C12",
+          "target_id": "ta247-177",
+          "target_tamil": "லி",
+          "target_latin": "li",
+          "category": "Uyirmei CV",
+          "row": 4,
+          "column": 3,
+          "cell_rect_mm": [
+            136.0,
+            217.75,
+            62.0,
+            62.25
+          ],
+          "label_rect_mm": [
+            136.0,
+            217.75,
+            62.0,
+            10.0
+          ],
+          "drawing_rect_mm": [
+            140.0,
+            230.75,
+            54.0,
+            45.25
+          ]
+        }
+      ]
+    }
+  ]
+}

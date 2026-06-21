@@ -1,0 +1,13 @@
+language: en
+model: gpt-5.4-mini
+pageindex_threshold: 20
+entity_types:
+  - writing_system
+  - glyph
+  - dataset
+  - software_repository
+  - research_paper
+  - person
+  - organization
+  - work
+  - other
