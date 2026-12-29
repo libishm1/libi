@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Libi reading test</title>
+<style>
+:root{--ink:#17211f;--paper:#f3f5f1;--card:#fff;--line:#c4ccc5;--soft:#5a6863;--go:#0f5c4d;--go-ink:#fff}
+@media(prefers-color-scheme:dark){:root{--ink:#e8eeea;--paper:#121816;--card:#1b2320;--line:#3b4843;--soft:#a3b1ab;--go:#6fcdb6;--go-ink:#0c1a16}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.5 "Noto Sans Tamil","Nirmala UI","Tamil Sangam MN",system-ui,sans-serif}
+main{max-width:560px;margin:0 auto;padding:20px 16px 48px}
+h1{font-size:1.5rem;line-height:1.25;margin:12px 0 8px}
+p{margin:0 0 14px}.soft{color:var(--soft);font-size:.92rem}
+progress{width:100%;height:6px;accent-color:var(--go)}
+.glyph{display:block;width:min(100%,340px);aspect-ratio:1;margin:14px auto;background:#fff;border:1px solid var(--line);border-radius:4px}
+label{display:block;margin:12px 0 4px}label.check{display:flex;gap:10px;align-items:center;min-height:44px;margin:0}
+input[type=text]{width:100%;font:inherit;font-size:1.35rem;padding:10px 12px;color:inherit;background:var(--card);border:1px solid var(--soft);border-radius:4px}
+input[type=checkbox],input[type=radio]{width:20px;height:20px;accent-color:var(--go)}
+button{font:inherit;color:inherit;background:var(--card);border:1px solid var(--soft);border-radius:4px;min-height:44px;padding:8px 16px;cursor:pointer}
+button.go{background:var(--go);border-color:var(--go);color:var(--go-ink);font-weight:600}
+:focus-visible{outline:3px solid var(--go);outline-offset:2px}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}.row .go{flex:1}
+.keys{display:grid;grid-template-columns:repeat(auto-fill,minmax(44px,1fr));gap:4px;margin-top:8px}.keys button{padding:4px;font-size:1.15rem}
+fieldset{border:0;padding:0;margin:14px 0}legend{padding:0;margin-bottom:4px}
+.scale{display:flex;gap:4px}.scale label{flex:1;margin:0;display:grid;justify-items:center;gap:4px;padding:8px 0;border:1px solid var(--line);border-radius:4px}
+textarea{width:100%;height:140px;font:13px/1.4 monospace;color:inherit;background:var(--card)}
+</style>
+</head>
+<body><main id="app" aria-live="polite"></main>
+<script type="application/json" id="board">__BOARD__</script>
+<script>
+"use strict";
+const B=JSON.parse(document.getElementById("board").textContent),app=document.getElementById("app"),KEY="libi-"+B.board_id;
+const CONS=[..."கஙசஞடணதநபமயரலவழளறன"],VOW=[..."அஆஇஈஉஊஎஏஐஒஓஔஃ"],SIGN=["","ா","ி","ீ","ு","ூ","ெ","ே","ை","ொ","ோ","ௌ","்"];
+const TURN={rotate_180:"rotate(180deg)",mirror_x:"scaleX(-1)",mirror_y:"scaleY(-1)"};
+let S=null;
+const store=v=>{try{v===undefined?0:localStorage.setItem(KEY,JSON.stringify(v))}catch(e){}};
+const load=()=>{try{return JSON.parse(localStorage.getItem(KEY))}catch(e){return null}};
+const el=(t,p={},...k)=>{const n=document.createElement(t);for(const[a,v]of Object.entries(p))a in n?n[a]=v:n.setAttribute(a,v);n.append(...k);return n};
+const uid=()=>[...crypto.getRandomValues(new Uint8Array(12))].map(b=>b.toString(16).padStart(2,"0")).join("");
+const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=crypto.getRandomValues(new Uint32Array(1))[0]%(i+1);[a[i],a[j]]=[a[j],a[i]]}return a};
+const event=(kind,item,extra)=>({schema_version:"1.0",event_id:uid(),kind,asset_sha256:item.a,board_id:B.board_id,reviewer:S.reviewer,created_at:new Date().toISOString(),...extra});
+function glyph(item,script){const i=el("img",{className:"glyph",src:item.img,alt:"Handwritten glyph to read"});if(script==="latin"&&item.latin_view)i.style.transform=TURN[item.latin_view]||"";return i}
+function start(){
+  const id=el("input",{type:"text",id:"rid",autocomplete:"off"}),ta=el("input",{type:"checkbox",checked:true}),la=el("input",{type:"checkbox",checked:true}),msg=el("p",{className:"soft",role:"alert"});
+  app.replaceChildren(el("h1",{},B.rate?"Rate these glyphs":"What do these glyphs say?"),
+   el("p",{},B.rate?"You will score each glyph for style and stroke, then choose what happens to it.":"You will see hand-drawn letters one at a time. Write the first reading that comes to mind. There is no score, and \u201ccannot read\u201d is a useful answer."),
+   el("label",{htmlFor:"rid"},"Your name or initials"),id,
+   ...(B.rate?[]:[el("label",{className:"check"},ta,"I read Tamil script"),el("label",{className:"check"},la,"I read English letters")]),msg,
+   el("div",{className:"row"},el("button",{className:"go",onclick(){
+     if(!id.value.trim()){msg.textContent="Add your name or initials first.";return id.focus()}
+     const scripts=B.rate?["rate"]:shuffle([...(ta.checked?["tamil"]:[]),...(la.checked?["latin"]:[])]);
+     if(!scripts.length){msg.textContent="Tick at least one script you read.";return}
+     S={reviewer:{id:id.value.trim(),reads_tamil:ta.checked,reads_latin:la.checked},queue:scripts.flatMap(s=>shuffle(B.items.map((_,i)=>i)).map(i=>[s,i])),at:0,events:[]};
+     store(S);next()}},"Start")));
+}
+function push(e){S.events.push(...e);S.at++;store(S);next()}
+function next(){
+  if(S.at>=S.queue.length)return done();
+  const[script,i]=S.queue[S.at],item=B.items[i],bar=el("progress",{max:S.queue.length,value:S.at,"aria-label":"Progress"});
+  if(script==="rate")return rate(item,bar);
+  const t0=performance.now(),inp=el("input",{type:"text",id:"ans",autocomplete:"off",autocapitalize:"off",spellcheck:false});
+  inp.lang=script==="tamil"?"ta":"en";
+  const send=v=>push([event("reading",item,{script,response:v,response_ms:Math.round(performance.now()-t0)})]);
+  const form=el("form",{onsubmit(e){e.preventDefault();if(inp.value.trim())send(inp.value.trim())}},
+    el("label",{htmlFor:"ans"},script==="tamil"?"Type it in Tamil":"Type it in English letters"),inp);
+  if(script==="tamil"){
+    let base="";const vowels=el("div",{className:"keys"}),cons=el("div",{className:"keys"});
+    const draw=()=>vowels.replaceChildren(...VOW.map((v,n)=>base?base+SIGN[n]:v).map(u=>el("button",{type:"button",onclick(){inp.value=u}},u)));
+    cons.append(...CONS.map(c=>el("button",{type:"button",onclick(){base=c;inp.value=c;draw()}},c)));draw();
+    form.append(el("p",{className:"soft",style:"margin:12px 0 0"},"No Tamil keyboard? Pick a letter, then its form."),cons,vowels);
+  }
+  form.append(el("div",{className:"row"},el("button",{type:"button",onclick:()=>send("")},"Cannot read"),el("button",{type:"submit",className:"go"},"Next")));
+  app.replaceChildren(bar,el("h1",{},script==="tamil"?"Which Tamil letter is this?":"Read this as English letters"),glyph(item,script),form);
+  if(matchMedia("(pointer:fine)").matches)inp.focus();
+}
+function scale(name,text){return el("fieldset",{},el("legend",{},text),el("div",{className:"scale"},...[1,2,3,4,5].map(n=>el("label",{},el("input",{type:"radio",name,value:String(n),required:true}),String(n)))))}
+function rate(item,bar){
+  const form=el("form",{onsubmit(e){e.preventDefault();const d=new FormData(form),out=[event("rating",item,{style_fidelity:+d.get("style"),stroke_naturalness:+d.get("stroke")})];
+    if(d.get("decision"))out.push(event("decision",item,{decision:d.get("decision")}));push(out)}},
+   scale("style","Matches the Libi style (5 is best)"),scale("stroke","Natural to write (5 is best)"),
+   el("fieldset",{},el("legend",{},"Decision (optional)"),...[["iterate","Redraw it"],["hold","Hold"],["accept_seed","Keep as a seed"],["reject","Reject"]].map(([v,t])=>el("label",{className:"check"},el("input",{type:"radio",name:"decision",value:v}),t))),
+   el("div",{className:"row"},el("button",{type:"submit",className:"go"},"Next")));
+  app.replaceChildren(bar,el("h1",{},"Rate this glyph"),glyph(item,""),form);
+}
+function done(){
+  const text=S.events.map(e=>JSON.stringify(e)).join("\n")+"\n";
+  app.replaceChildren(el("h1",{},"Finished, thank you"),el("p",{},"Save your answers and send the file back to whoever shared this page. Nothing has been sent automatically."),
+   el("div",{className:"row"},el("button",{className:"go",onclick(){const a=el("a",{href:URL.createObjectURL(new Blob([text],{type:"application/x-ndjson"})),download:`libi-${B.board_id}-${S.reviewer.id.replace(/[^a-z0-9]+/gi,"-")}.jsonl`});document.body.append(a);a.click();a.remove()}},"Save answers"),
+    el("button",{onclick(){S=null;try{localStorage.removeItem(KEY)}catch(e){}start()}},"New reader")),
+   el("p",{className:"soft",style:"margin-top:20px"},"If saving does not work, copy this text instead."),el("textarea",{readOnly:true,value:text,"aria-label":"Answers as text"}));
+}
+S=load();S&&S.queue?next():start();
+</script>
+</body>
+</html>

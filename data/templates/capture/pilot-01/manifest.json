@@ -1,0 +1,1094 @@
+{
+  "schema_version": "1.0",
+  "template_id": "libi-pilot-01",
+  "description": "A4 3x4 Libi glyph capture template with deterministic crop rectangles.",
+  "page_size_mm": [
+    210.0,
+    297.0
+  ],
+  "cells_per_page": 12,
+  "target_count": 36,
+  "page_count": 3,
+  "pages": [
+    {
+      "page_id": "LIBI-PILOT-01-P001",
+      "page_number": 1,
+      "page_size_mm": [
+        210.0,
+        297.0
+      ],
+      "marker_rects_mm": {
+        "top_left": [
+          5.0,
+          5.0,
+          8.0,
+          8.0
+        ],
+        "top_right": [
+          197.0,
+          5.0,
+          8.0,
+          8.0
+        ],
+        "bottom_left": [
+          5.0,
+          284.0,
+          8.0,
+          8.0
+        ],
+        "bottom_right": [
+          197.0,
+          284.0,
+          8.0,
+          8.0
+        ]
+      },
+      "cells": [
+        {
+          "cell_id": "LIBI-PILOT-01-P001-C01",
+          "target_id": "ta247-001",
+          "target_tamil": "அ",
+          "target_latin": "a",
+          "category": "Uyir vowel",
+          "row": 1,
+          "column": 1,
+          "cell_rect_mm": [
+            12.0,
+            31.0,
+            62.0,
+            62.25
+          ],
+          "label_rect_mm": [
+            12.0,
+            31.0,
+            62.0,
+            10.0
+          ],
+          "drawing_rect_mm": [
+            16.0,
+            44.0,
+            54.0,
+            45.25
+          ]
+        },
+        {
+          "cell_id": "LIBI-PILOT-01-P001-C02",
+          "target_id": "ta247-003",
+          "target_tamil": "இ",
+          "target_latin": "i",
+          "category": "Uyir vowel",
+          "row": 1,
+          "column": 2,
+          "cell_rect_mm": [
+            74.0,
+            31.0,
+            62.0,
+            62.25
+          ],
+          "label_rect_mm": [
+            74.0,
+            31.0,
+            62.0,
+            10.0
+          ],
+          "drawing_rect_mm": [
+            78.0,
+            44.0,
+            54.0,
+            45.25
+          ]
+        },
+        {
+          "cell_id": "LIBI-PILOT-01-P001-C03",
+          "target_id": "ta247-007",
+          "target_tamil": "எ",
+          "target_latin": "e",
+          "category": "Uyir vowel",
+          "row": 1,
+          "column": 3,
+          "cell_rect_mm": [
+            136.0,
+            31.0,
+            62.0,
+            62.25
+          ],
+          "label_rect_mm": [
+            136.0,
+            31.0,
+            62.0,
+            10.0
+          ],
+          "drawing_rect_mm": [
+            140.0,
+            44.0,
+            54.0,
+            45.25
+          ]
+        },
+        {
+          "cell_id": "LIBI-PILOT-01-P001-C04",
+          "target_id": "ta247-013",
+          "target_tamil": "க்",
+          "target_latin": "k",
+          "category": "Mei consonant",
+          "row": 2,
+          "column": 1,
+          "cell_rect_mm": [
+            12.0,
+            93.25,
+            62.0,
+            62.25
+          ],
+          "label_rect_mm": [
+            12.0,
+            93.25,
+            62.0,
+            10.0
+          ],
+          "drawing_rect_mm": [
+            16.0,
+            106.25,
+            54.0,
+            45.25
+          ]
+        },
+        {
+          "cell_id": "LIBI-PILOT-01-P001-C05",
+          "target_id": "ta247-014",
+          "target_tamil": "ங்",
+          "target_latin": "ng",
+          "category": "Mei consonant",
+          "row": 2,
+          "column": 2,
+          "cell_rect_mm": [
+            74.0,
+            93.25,
+            62.0,
+            62.25
+          ],
+          "label_rect_mm": [
+            74.0,
+            93.25,
+            62.0,
+            10.0
+          ],
+          "drawing_rect_mm": [
+            78.0,
+            106.25,
+            54.0,
+            45.25
+          ]
+        },
+        {
+          "cell_id": "LIBI-PILOT-01-P001-C06",
+          "target_id": "ta247-018",
+          "target_tamil": "ண்",
+          "target_latin": "N",
+          "category": "Mei consonant",
+          "row": 2,
+          "column": 3,
+          "cell_rect_mm": [
+            136.0,
+            93.25,
+            62.0,
+            62.25
+          ],
+          "label_rect_mm": [
+            136.0,
+            93.25,
+            62.0,
+            10.0
+          ],
+          "drawing_rect_mm": [
+            140.0,
+            106.25,
+            54.0,
+            45.25
+          ]
+        },
+        {
+          "cell_id": "LIBI-PILOT-01-P001-C07",
+          "target_id": "ta247-020",
+          "target_tamil": "ந்",
+          "target_latin": "n",
+          "category": "Mei consonant",
+          "row": 3,
+          "column": 1,
+          "cell_rect_mm": [
+            12.0,
+            155.5,
+            62.0,
+            62.25
+          ],
+          "label_rect_mm": [
+            12.0,
+            155.5,
+            62.0,
+            10.0
+          ],
+          "drawing_rect_mm": [
+            16.0,
+            168.5,
+            54.0,
+            45.25
+          ]
+        },
+        {
+          "cell_id": "LIBI-PILOT-01-P001-C08",
+          "target_id": "ta247-022",
+          "target_tamil": "ம்",
+          "target_latin": "m",
+          "category": "Mei consonant",
+          "row": 3,
+          "column": 2,
+          "cell_rect_mm": [
+            74.0,
+            155.5,
+            62.0,
+            62.25
+          ],
+          "label_rect_mm": [
+            74.0,
+            155.5,
+            62.0,
+            10.0
+          ],
+          "drawing_rect_mm": [
+            78.0,
+            168.5,
+            54.0,
+            45.25
+          ]
+        },
+        {
+          "cell_id": "LIBI-PILOT-01-P001-C09",
+          "target_id": "ta247-024",
+          "target_tamil": "ர்",
+          "target_latin": "r",
+          "category": "Mei consonant",
+          "row": 3,
+          "column": 3,
+          "cell_rect_mm": [
+            136.0,
+            155.5,
+            62.0,
+            62.25
+          ],
+          "label_rect_mm": [
+            136.0,
+            155.5,
+            62.0,
+            10.0
+          ],
+          "drawing_rect_mm": [
+            140.0,
+            168.5,
+            54.0,
+            45.25
+          ]
+        },
+        {
+          "cell_id": "LIBI-PILOT-01-P001-C10",
+          "target_id": "ta247-025",
+          "target_tamil": "ல்",
+          "target_latin": "l",
+          "category": "Mei consonant",
+          "row": 4,
+          "column": 1,
+          "cell_rect_mm": [
+            12.0,
+            217.75,
+            62.0,
+            62.25
+          ],
+          "label_rect_mm": [
+            12.0,
+            217.75,
+            62.0,
+            10.0
+          ],
+          "drawing_rect_mm": [
+            16.0,
+            230.75,
+            54.0,
+            45.25
+          ]
+        },
+        {
+          "cell_id": "LIBI-PILOT-01-P001-C11",
+          "target_id": "ta247-027",
+          "target_tamil": "ழ்",
+          "target_latin": "zh",
+          "category": "Mei consonant",
+          "row": 4,
+          "column": 2,
+          "cell_rect_mm": [
+            74.0,
+            217.75,
+            62.0,
+            62.25
+          ],
+          "label_rect_mm": [
+            74.0,
+            217.75,
+            62.0,
+            10.0
+          ],
+          "drawing_rect_mm": [
+            78.0,
+            230.75,
+            54.0,
+            45.25
+          ]
+        },
+        {
+          "cell_id": "LIBI-PILOT-01-P001-C12",
+          "target_id": "ta247-028",
+          "target_tamil": "ள்",
+          "target_latin": "L",
+          "category": "Mei consonant",
+          "row": 4,
+          "column": 3,
+          "cell_rect_mm": [
+            136.0,
+            217.75,
+            62.0,
+            62.25
+          ],
+          "label_rect_mm": [
+            136.0,
+            217.75,
+            62.0,
+            10.0
+          ],
+          "drawing_rect_mm": [
+            140.0,
+            230.75,
+            54.0,
+            45.25
+          ]
+        }
+      ]
+    },
+    {
+      "page_id": "LIBI-PILOT-01-P002",
+      "page_number": 2,
+      "page_size_mm": [
+        210.0,
+        297.0
+      ],
+      "marker_rects_mm": {
+        "top_left": [
+          5.0,
+          5.0,
+          8.0,
+          8.0
+        ],
+        "top_right": [
+          197.0,
+          5.0,
+          8.0,
+          8.0
+        ],
+        "bottom_left": [
+          5.0,
+          284.0,
+          8.0,
+          8.0
+        ],
+        "bottom_right": [
+          197.0,
+          284.0,
+          8.0,
+          8.0
+        ]
+      },
+      "cells": [
+        {
+          "cell_id": "LIBI-PILOT-01-P002-C01",
+          "target_id": "ta247-030",
+          "target_tamil": "ன்",
+          "target_latin": "n2",
+          "category": "Mei consonant",
+          "row": 1,
+          "column": 1,
+          "cell_rect_mm": [
+            12.0,
+            31.0,
+            62.0,
+            62.25
+          ],
+          "label_rect_mm": [
+            12.0,
+            31.0,
+            62.0,
+            10.0
+          ],
+          "drawing_rect_mm": [
+            16.0,
+            44.0,
+            54.0,
+            45.25
+          ]
+        },
+        {
+          "cell_id": "LIBI-PILOT-01-P002-C02",
+          "target_id": "ta247-031",
+          "target_tamil": "க",
+          "target_latin": "ka",
+          "category": "Uyirmei CV",
+          "row": 1,
+          "column": 2,
+          "cell_rect_mm": [
+            74.0,
+            31.0,
+            62.0,
+            62.25
+          ],
+          "label_rect_mm": [
+            74.0,
+            31.0,
+            62.0,
+            10.0
+          ],
+          "drawing_rect_mm": [
+            78.0,
+            44.0,
+            54.0,
+            45.25
+          ]
+        },
+        {
+          "cell_id": "LIBI-PILOT-01-P002-C03",
+          "target_id": "ta247-032",
+          "target_tamil": "கா",
+          "target_latin": "kaa",
+          "category": "Uyirmei CV",
+          "row": 1,
+          "column": 3,
+          "cell_rect_mm": [
+            136.0,
+            31.0,
+            62.0,
+            62.25
+          ],
+          "label_rect_mm": [
+            136.0,
+            31.0,
+            62.0,
+            10.0
+          ],
+          "drawing_rect_mm": [
+            140.0,
+            44.0,
+            54.0,
+            45.25
+          ]
+        },
+        {
+          "cell_id": "LIBI-PILOT-01-P002-C04",
+          "target_id": "ta247-035",
+          "target_tamil": "கு",
+          "target_latin": "ku",
+          "category": "Uyirmei CV",
+          "row": 2,
+          "column": 1,
+          "cell_rect_mm": [
+            12.0,
+            93.25,
+            62.0,
+            62.25
+          ],
+          "label_rect_mm": [
+            12.0,
+            93.25,
+            62.0,
+            10.0
+          ],
+          "drawing_rect_mm": [
+            16.0,
+            106.25,
+            54.0,
+            45.25
+          ]
+        },
+        {
+          "cell_id": "LIBI-PILOT-01-P002-C05",
+          "target_id": "ta247-036",
+          "target_tamil": "கூ",
+          "target_latin": "kuu",
+          "category": "Uyirmei CV",
+          "row": 2,
+          "column": 2,
+          "cell_rect_mm": [
+            74.0,
+            93.25,
+            62.0,
+            62.25
+          ],
+          "label_rect_mm": [
+            74.0,
+            93.25,
+            62.0,
+            10.0
+          ],
+          "drawing_rect_mm": [
+            78.0,
+            106.25,
+            54.0,
+            45.25
+          ]
+        },
+        {
+          "cell_id": "LIBI-PILOT-01-P002-C06",
+          "target_id": "ta247-061",
+          "target_tamil": "செ",
+          "target_latin": "che",
+          "category": "Uyirmei CV",
+          "row": 2,
+          "column": 3,
+          "cell_rect_mm": [
+            136.0,
+            93.25,
+            62.0,
+            62.25
+          ],
+          "label_rect_mm": [
+            136.0,
+            93.25,
+            62.0,
+            10.0
+          ],
+          "drawing_rect_mm": [
+            140.0,
+            106.25,
+            54.0,
+            45.25
+          ]
+        },
+        {
+          "cell_id": "LIBI-PILOT-01-P002-C07",
+          "target_id": "ta247-062",
+          "target_tamil": "சே",
+          "target_latin": "chee",
+          "category": "Uyirmei CV",
+          "row": 3,
+          "column": 1,
+          "cell_rect_mm": [
+            12.0,
+            155.5,
+            62.0,
+            62.25
+          ],
+          "label_rect_mm": [
+            12.0,
+            155.5,
+            62.0,
+            10.0
+          ],
+          "drawing_rect_mm": [
+            16.0,
+            168.5,
+            54.0,
+            45.25
+          ]
+        },
+        {
+          "cell_id": "LIBI-PILOT-01-P002-C08",
+          "target_id": "ta247-067",
+          "target_tamil": "ஞ",
+          "target_latin": "nja",
+          "category": "Uyirmei CV",
+          "row": 3,
+          "column": 2,
+          "cell_rect_mm": [
+            74.0,
+            155.5,
+            62.0,
+            62.25
+          ],
+          "label_rect_mm": [
+            74.0,
+            155.5,
+            62.0,
+            10.0
+          ],
+          "drawing_rect_mm": [
+            78.0,
+            168.5,
+            54.0,
+            45.25
+          ]
+        },
+        {
+          "cell_id": "LIBI-PILOT-01-P002-C09",
+          "target_id": "ta247-079",
+          "target_tamil": "ட",
+          "target_latin": "Ta",
+          "category": "Uyirmei CV",
+          "row": 3,
+          "column": 3,
+          "cell_rect_mm": [
+            136.0,
+            155.5,
+            62.0,
+            62.25
+          ],
+          "label_rect_mm": [
+            136.0,
+            155.5,
+            62.0,
+            10.0
+          ],
+          "drawing_rect_mm": [
+            140.0,
+            168.5,
+            54.0,
+            45.25
+          ]
+        },
+        {
+          "cell_id": "LIBI-PILOT-01-P002-C10",
+          "target_id": "ta247-083",
+          "target_tamil": "டு",
+          "target_latin": "Tu",
+          "category": "Uyirmei CV",
+          "row": 4,
+          "column": 1,
+          "cell_rect_mm": [
+            12.0,
+            217.75,
+            62.0,
+            62.25
+          ],
+          "label_rect_mm": [
+            12.0,
+            217.75,
+            62.0,
+            10.0
+          ],
+          "drawing_rect_mm": [
+            16.0,
+            230.75,
+            54.0,
+            45.25
+          ]
+        },
+        {
+          "cell_id": "LIBI-PILOT-01-P002-C11",
+          "target_id": "ta247-103",
+          "target_tamil": "த",
+          "target_latin": "tha",
+          "category": "Uyirmei CV",
+          "row": 4,
+          "column": 2,
+          "cell_rect_mm": [
+            74.0,
+            217.75,
+            62.0,
+            62.25
+          ],
+          "label_rect_mm": [
+            74.0,
+            217.75,
+            62.0,
+            10.0
+          ],
+          "drawing_rect_mm": [
+            78.0,
+            230.75,
+            54.0,
+            45.25
+          ]
+        },
+        {
+          "cell_id": "LIBI-PILOT-01-P002-C12",
+          "target_id": "ta247-105",
+          "target_tamil": "தி",
+          "target_latin": "thi",
+          "category": "Uyirmei CV",
+          "row": 4,
+          "column": 3,
+          "cell_rect_mm": [
+            136.0,
+            217.75,
+            62.0,
+            62.25
+          ],
+          "label_rect_mm": [
+            136.0,
+            217.75,
+            62.0,
+            10.0
+          ],
+          "drawing_rect_mm": [
+            140.0,
+            230.75,
+            54.0,
+            45.25
+          ]
+        }
+      ]
+    },
+    {
+      "page_id": "LIBI-PILOT-01-P003",
+      "page_number": 3,
+      "page_size_mm": [
+        210.0,
+        297.0
+      ],
+      "marker_rects_mm": {
+        "top_left": [
+          5.0,
+          5.0,
+          8.0,
+          8.0
+        ],
+        "top_right": [
+          197.0,
+          5.0,
+          8.0,
+          8.0
+        ],
+        "bottom_left": [
+          5.0,
+          284.0,
+          8.0,
+          8.0
+        ],
+        "bottom_right": [
+          197.0,
+          284.0,
+          8.0,
+          8.0
+        ]
+      },
+      "cells": [
+        {
+          "cell_id": "LIBI-PILOT-01-P003-C01",
+          "target_id": "ta247-106",
+          "target_tamil": "தீ",
+          "target_latin": "thii",
+          "category": "Uyirmei CV",
+          "row": 1,
+          "column": 1,
+          "cell_rect_mm": [
+            12.0,
+            31.0,
+            62.0,
+            62.25
+          ],
+          "label_rect_mm": [
+            12.0,
+            31.0,
+            62.0,
+            10.0
+          ],
+          "drawing_rect_mm": [
+            16.0,
+            44.0,
+            54.0,
+            45.25
+          ]
+        },
+        {
+          "cell_id": "LIBI-PILOT-01-P003-C02",
+          "target_id": "ta247-107",
+          "target_tamil": "து",
+          "target_latin": "thu",
+          "category": "Uyirmei CV",
+          "row": 1,
+          "column": 2,
+          "cell_rect_mm": [
+            74.0,
+            31.0,
+            62.0,
+            62.25
+          ],
+          "label_rect_mm": [
+            74.0,
+            31.0,
+            62.0,
+            10.0
+          ],
+          "drawing_rect_mm": [
+            78.0,
+            44.0,
+            54.0,
+            45.25
+          ]
+        },
+        {
+          "cell_id": "LIBI-PILOT-01-P003-C03",
+          "target_id": "ta247-127",
+          "target_tamil": "ப",
+          "target_latin": "pa",
+          "category": "Uyirmei CV",
+          "row": 1,
+          "column": 3,
+          "cell_rect_mm": [
+            136.0,
+            31.0,
+            62.0,
+            62.25
+          ],
+          "label_rect_mm": [
+            136.0,
+            31.0,
+            62.0,
+            10.0
+          ],
+          "drawing_rect_mm": [
+            140.0,
+            44.0,
+            54.0,
+            45.25
+          ]
+        },
+        {
+          "cell_id": "LIBI-PILOT-01-P003-C04",
+          "target_id": "ta247-136",
+          "target_tamil": "பொ",
+          "target_latin": "po",
+          "category": "Uyirmei CV",
+          "row": 2,
+          "column": 1,
+          "cell_rect_mm": [
+            12.0,
+            93.25,
+            62.0,
+            62.25
+          ],
+          "label_rect_mm": [
+            12.0,
+            93.25,
+            62.0,
+            10.0
+          ],
+          "drawing_rect_mm": [
+            16.0,
+            106.25,
+            54.0,
+            45.25
+          ]
+        },
+        {
+          "cell_id": "LIBI-PILOT-01-P003-C05",
+          "target_id": "ta247-137",
+          "target_tamil": "போ",
+          "target_latin": "poo",
+          "category": "Uyirmei CV",
+          "row": 2,
+          "column": 2,
+          "cell_rect_mm": [
+            74.0,
+            93.25,
+            62.0,
+            62.25
+          ],
+          "label_rect_mm": [
+            74.0,
+            93.25,
+            62.0,
+            10.0
+          ],
+          "drawing_rect_mm": [
+            78.0,
+            106.25,
+            54.0,
+            45.25
+          ]
+        },
+        {
+          "cell_id": "LIBI-PILOT-01-P003-C06",
+          "target_id": "ta247-138",
+          "target_tamil": "பௌ",
+          "target_latin": "pau",
+          "category": "Uyirmei CV",
+          "row": 2,
+          "column": 3,
+          "cell_rect_mm": [
+            136.0,
+            93.25,
+            62.0,
+            62.25
+          ],
+          "label_rect_mm": [
+            136.0,
+            93.25,
+            62.0,
+            10.0
+          ],
+          "drawing_rect_mm": [
+            140.0,
+            106.25,
+            54.0,
+            45.25
+          ]
+        },
+        {
+          "cell_id": "LIBI-PILOT-01-P003-C07",
+          "target_id": "ta247-151",
+          "target_tamil": "ய",
+          "target_latin": "ya",
+          "category": "Uyirmei CV",
+          "row": 3,
+          "column": 1,
+          "cell_rect_mm": [
+            12.0,
+            155.5,
+            62.0,
+            62.25
+          ],
+          "label_rect_mm": [
+            12.0,
+            155.5,
+            62.0,
+            10.0
+          ],
+          "drawing_rect_mm": [
+            16.0,
+            168.5,
+            54.0,
+            45.25
+          ]
+        },
+        {
+          "cell_id": "LIBI-PILOT-01-P003-C08",
+          "target_id": "ta247-167",
+          "target_tamil": "ரு",
+          "target_latin": "ru",
+          "category": "Uyirmei CV",
+          "row": 3,
+          "column": 2,
+          "cell_rect_mm": [
+            74.0,
+            155.5,
+            62.0,
+            62.25
+          ],
+          "label_rect_mm": [
+            74.0,
+            155.5,
+            62.0,
+            10.0
+          ],
+          "drawing_rect_mm": [
+            78.0,
+            168.5,
+            54.0,
+            45.25
+          ]
+        },
+        {
+          "cell_id": "LIBI-PILOT-01-P003-C09",
+          "target_id": "ta247-177",
+          "target_tamil": "லி",
+          "target_latin": "li",
+          "category": "Uyirmei CV",
+          "row": 3,
+          "column": 3,
+          "cell_rect_mm": [
+            136.0,
+            155.5,
+            62.0,
+            62.25
+          ],
+          "label_rect_mm": [
+            136.0,
+            155.5,
+            62.0,
+            10.0
+          ],
+          "drawing_rect_mm": [
+            140.0,
+            168.5,
+            54.0,
+            45.25
+          ]
+        },
+        {
+          "cell_id": "LIBI-PILOT-01-P003-C10",
+          "target_id": "ta247-183",
+          "target_tamil": "லை",
+          "target_latin": "lai",
+          "category": "Uyirmei CV",
+          "row": 4,
+          "column": 1,
+          "cell_rect_mm": [
+            12.0,
+            217.75,
+            62.0,
+            62.25
+          ],
+          "label_rect_mm": [
+            12.0,
+            217.75,
+            62.0,
+            10.0
+          ],
+          "drawing_rect_mm": [
+            16.0,
+            230.75,
+            54.0,
+            45.25
+          ]
+        },
+        {
+          "cell_id": "LIBI-PILOT-01-P003-C11",
+          "target_id": "ta247-187",
+          "target_tamil": "வ",
+          "target_latin": "va",
+          "category": "Uyirmei CV",
+          "row": 4,
+          "column": 2,
+          "cell_rect_mm": [
+            74.0,
+            217.75,
+            62.0,
+            62.25
+          ],
+          "label_rect_mm": [
+            74.0,
+            217.75,
+            62.0,
+            10.0
+          ],
+          "drawing_rect_mm": [
+            78.0,
+            230.75,
+            54.0,
+            45.25
+          ]
+        },
+        {
+          "cell_id": "LIBI-PILOT-01-P003-C12",
+          "target_id": "ta247-227",
+          "target_tamil": "று",
+          "target_latin": "Ru",
+          "category": "Uyirmei CV",
+          "row": 4,
+          "column": 3,
+          "cell_rect_mm": [
+            136.0,
+            217.75,
+            62.0,
+            62.25
+          ],
+          "label_rect_mm": [
+            136.0,
+            217.75,
+            62.0,
+            10.0
+          ],
+          "drawing_rect_mm": [
+            140.0,
+            230.75,
+            54.0,
+            45.25
+          ]
+        }
+      ]
+    }
+  ]
+}

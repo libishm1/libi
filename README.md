@@ -26,5 +26,20 @@ See `docs/OPENKB_COMPATIBILITY.md` for the boundary between this offline layout
 and OpenKB's optional LLM/PageIndex compiler. See
 `docs/PUBLIC_DATA_POLICY.md` for the public/private data boundary.
 
+## From drawing to evidence
+
+Install with `pip install -e ".[image,dev]"`, then:
+
+```powershell
+# 1. Print data/templates/capture/pilot-01/libi-pilot-01-capture-book.pdf at 100%, draw, photograph
+python .\tools\extract_capture_sheet.py photo.jpg .\data\templates\capture\pilot-01\manifest.json .\output\s01-p1
+libi import-extraction .\output\s01-p1 --creator "Libish" --session s01
+libi review-board .\output\read.html          # blind test, send to readers
+libi review-board .\output\rate.html --rate   # style and stroke, for the design team
+libi contact-sheet .\output\contact.html
+libi import-reviews answers.jsonl
+libi rank
+```
+
 For hand-drawn sheets, use the ready-to-print PDFs and extractor documented in
 `docs/CAPTURE_AND_EXTRACTION.md`.

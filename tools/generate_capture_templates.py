@@ -15,7 +15,9 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Iterable
 
+import cv2
 import fitz
+import numpy as np
 
 ROOT = Path(__file__).resolve().parents[1]
 A4_W_MM = 210.0
@@ -36,6 +38,31 @@ MARKER_BITS = {
     "bottom_left": ("11111", "10001", "10111", "10001", "11111"),
     "bottom_right": ("11111", "10101", "10111", "10001", "11111"),
 }
+
+
+# Page-ID QR code. It sits between the title and the top-right marker.
+CODE_RECT = [177.0, 4.0, 14.0, 14.0]
+
+
+def code_modules(page_id: str) -> np.ndarray:
+    """Return the QR module matrix; True is black."""
+    image = cv2.QRCodeEncoder.create().encode(page_id)
+    dark = image < 128
+    rows, columns = np.flatnonzero(dark.any(axis=1)), np.flatnonzero(dark.any(axis=0))
+    dark = dark[rows[0] : rows[-1] + 1, columns[0] : columns[-1] + 1]
+    # The top-left finder pattern is seven modules wide.
+    module = int(np.argmin(dark[0])) // 7
+    return dark[module // 2 :: module, module // 2 :: module]
+
+
+def code_rects(page_id: str) -> list[list[float]]:
+    modules = code_modules(page_id)
+    x, y, size, _ = CODE_RECT
+    step = size / len(modules)
+    return [
+        [x + column * step, y + row * step, step, step]
+        for row, column in zip(*np.nonzero(modules))
+    ]
 
 
 @dataclass(frozen=True)
@@ -137,6 +164,8 @@ def render_svg(page: dict) -> str:
         '</style>',
     ]
     body.extend(svg_marker(name) for name in MARKER_RECTS)
+    path = "".join(f"M{x:.3f} {y:.3f}h{w:.3f}v{h:.3f}h-{w:.3f}z" for x, y, w, h in code_rects(page["page_id"]))
+    body.append(f'<path d="{path}" fill="#000"/>')
     body.extend(
         [
             '<text x="105" y="10" text-anchor="middle" font-size="5" font-weight="700">LIBI GLYPH CAPTURE</text>',
@@ -195,6 +224,11 @@ def render_pdf(pages: list[dict], destination: Path) -> None:
         page = document.new_page(width=page_rect.width, height=page_rect.height)
         for name in MARKER_RECTS:
             draw_pdf_marker(page, name)
+        code = page.new_shape()
+        for rect in code_rects(record["page_id"]):
+            code.draw_rect(mm_rect(rect))
+        code.finish(color=None, fill=(0, 0, 0), width=0)
+        code.commit()
         add_pdf_text(
             page,
             [35, 6, 140, 12],

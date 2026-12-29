@@ -12,7 +12,14 @@ needed to develop and evaluate the Libi Tanglish bisyllabary.
 - curated project documentation, concepts, summaries, and research notes; and
 - metadata that identifies pinned external research repositories.
 
+The unit frequencies in `data/inventory/tamil_247_frequency.csv` and `pilot-01.json`
+are derived from [wordfreq](https://github.com/rspeer/wordfreq) by Robyn Speer,
+whose data is CC BY-SA 4.0. The derived tables carry the same license.
+
 ## Kept local
+
+`data/ingest/` contents, including reader answers, are ignored by Git. Publish a
+glyph on purpose with `git add -f`.
 
 The following inputs are intentionally ignored by Git:
 

@@ -24,6 +24,9 @@ Recommended asset name:
 
 ## Artist workflow
 
+`libi import-extraction` does steps 1, 2 and 4 for photographed sheets. The steps
+below are for direct SVG or PNG assets.
+
 For photographed paper, start with the printable workflow in
 `docs/CAPTURE_AND_EXTRACTION.md`. It creates stable page/cell/target lineage
 before individual submission records are created.

@@ -8,7 +8,7 @@ supporting signals.
 
 ## Current provisional score
 
-Human 1–5 ratings are normalized to `[0, 1]`. Tamil and Latin readability are
+Human 1–5 ratings are divided by 5, so the range is `[0.2, 1]`. Tamil and Latin readability are
 combined with the harmonic mean:
 
 `Rhuman = 2 RT RL / (RT + RL)`
@@ -26,6 +26,27 @@ components:
 Missing machine measures are omitted and the remaining weights are normalized;
 the result is marked provisional. Both human readings must be at least 2/5 for a
 candidate to be rankable. “Rankable” is not “accepted.”
+
+## Evidence from the reading test
+
+`libi rank` works from the append-only log `data/ingest/reviews/events.jsonl`,
+separately from the provisional score above. A reading counts only if:
+
+- the reader typed it freely; the test page never contains the target;
+- it is that reader's first look at that glyph in that script;
+- the reader is not the glyph's creator, and reads the script.
+
+Tamil must match exactly. Latin accepts `ascii_strict` or a listed Tanglish alias,
+ignoring case. Readers do not type `l/L` or `n/N`, so the Latin test cannot
+separate `ல/ள`; only the Tamil test does.
+
+Each script reports correct answers, readers, and the lower end of the 95% Wilson
+interval. The dual figure is the harmonic mean of the two lower ends. Glyphs under
+five readers per script are listed but not rankable. `pareto` marks glyphs that no
+other proposal for the same target beats on Tamil, Latin and style together.
+
+Known limit: a reader who takes both tests sees each glyph twice. Script order is
+random per reader, which balances this effect but does not remove it.
 
 ## Next evaluation layers
 

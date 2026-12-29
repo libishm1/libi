@@ -10,7 +10,15 @@ requires-python = ">=3.11"
 dependencies = ["jsonschema>=4.20"]
 
 [project.optional-dependencies]
-image = ["numpy>=1.26", "Pillow>=10", "scipy>=1.11"]
+image = [
+  "numpy>=1.26",
+  "Pillow>=10",
+  "scipy>=1.11",
+  "opencv-python-headless>=4.10",
+  "scikit-image>=0.24",
+  "PyMuPDF>=1.24",
+]
+corpus = ["scipy>=1.11", "numpy>=1.26", "wordfreq>=3.1"]
 dev = ["pytest>=8"]
 
 [project.scripts]
@@ -18,6 +26,9 @@ libi = "libi.cli:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[tool.setuptools.package-data]
+libi = ["board.html"]
 
 [tool.pytest.ini_options]
 pythonpath = ["src"]
