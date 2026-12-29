@@ -5,10 +5,21 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import sys
 from pathlib import Path
 
 import cv2
 import numpy as np
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
+
+from libi.capture import (  # noqa: E402
+    RegistrationError,
+    describe_ink,
+    ink_mask,
+    read_page_code,
+    register_by_markers,
+)
 
 
 def sha256(path: Path) -> str:
@@ -59,34 +70,37 @@ def find_page_quad(image: np.ndarray) -> np.ndarray:
 def rectify_page(
     image: np.ndarray,
     *,
-    width_mm: float,
-    height_mm: float,
+    page: dict,
     pixels_per_mm: float,
     already_rectified: bool,
-) -> np.ndarray:
-    target_width = round(width_mm * pixels_per_mm)
-    target_height = round(height_mm * pixels_per_mm)
-    if already_rectified:
-        return cv2.resize(image, (target_width, target_height), interpolation=cv2.INTER_AREA)
-    source = find_page_quad(image)
-    destination = np.array(
-        [
-            [0, 0],
-            [target_width - 1, 0],
-            [target_width - 1, target_height - 1],
-            [0, target_height - 1],
-        ],
-        dtype=np.float32,
-    )
-    transform = cv2.getPerspectiveTransform(source, destination)
-    return cv2.warpPerspective(
+    page_edge_fallback: bool = False,
+) -> tuple[np.ndarray, dict]:
+    width_mm, height_mm = page["page_size_mm"]
+    size = (round(width_mm * pixels_per_mm), round(height_mm * pixels_per_mm))
+    try:
+        transform, report = register_by_markers(image, page["marker_rects_mm"], pixels_per_mm)
+    except RegistrationError as error:
+        if already_rectified:
+            resized = cv2.resize(image, size, interpolation=cv2.INTER_AREA)
+            return resized, {"method": "already_rectified", "orientation_verified": False}
+        if not page_edge_fallback:
+            raise
+        print(f"warning: {error} Using the paper edge; check orientation by eye.", file=sys.stderr)
+        width, height = size
+        destination = np.float32([[0, 0], [width - 1, 0], [width - 1, height - 1], [0, height - 1]])
+        transform = cv2.getPerspectiveTransform(find_page_quad(image), destination)
+        report = {"method": "page_edge", "orientation_verified": False}
+    else:
+        report["orientation_verified"] = True
+    rectified = cv2.warpPerspective(
         image,
         transform,
-        (target_width, target_height),
-        flags=cv2.INTER_CUBIC,
+        size,
+        flags=cv2.INTER_AREA if max(image.shape) > max(size) else cv2.INTER_CUBIC,
         borderMode=cv2.BORDER_CONSTANT,
         borderValue=(255, 255, 255),
     )
+    return rectified, report
 
 
 def rotate_page(image: np.ndarray, degrees: int) -> np.ndarray:
@@ -109,24 +123,6 @@ def crop_mm(image: np.ndarray, rect: list[float], pixels_per_mm: float, inset_mm
     x0, y0 = round(x * pixels_per_mm), round(y * pixels_per_mm)
     x1, y1 = round((x + width) * pixels_per_mm), round((y + height) * pixels_per_mm)
     return image[max(0, y0) : y1, max(0, x0) : x1].copy()
-
-
-def ink_mask(crop: np.ndarray) -> np.ndarray:
-    gray = cv2.cvtColor(crop, cv2.COLOR_BGR2GRAY)
-    background = cv2.GaussianBlur(gray, (0, 0), sigmaX=max(8, min(gray.shape) / 18))
-    darkness = cv2.subtract(background, gray)
-    darkness = cv2.normalize(darkness, None, 0, 255, cv2.NORM_MINMAX)
-    otsu, _ = cv2.threshold(darkness, 0, 255, cv2.THRESH_BINARY + cv2.THRESH_OTSU)
-    threshold = max(7, int(otsu * 0.72))
-    mask = np.where(darkness >= threshold, 255, 0).astype(np.uint8)
-    mask = cv2.morphologyEx(mask, cv2.MORPH_OPEN, np.ones((2, 2), np.uint8))
-    count, labels, stats, _ = cv2.connectedComponentsWithStats(mask, connectivity=8)
-    cleaned = np.zeros_like(mask)
-    minimum_area = max(10, round(mask.size * 0.00008))
-    for label in range(1, count):
-        if stats[label, cv2.CC_STAT_AREA] >= minimum_area:
-            cleaned[labels == label] = 255
-    return cleaned
 
 
 def fit_square(image: np.ndarray, size: int, *, binary: bool = False) -> np.ndarray:
@@ -168,26 +164,48 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--pixels-per-mm", type=float, default=10.0)
     parser.add_argument("--rotate", type=int, choices=(0, 90, 180, 270), default=0)
     parser.add_argument("--already-rectified", action="store_true")
+    parser.add_argument(
+        "--page-edge-fallback",
+        action="store_true",
+        help="If the corner markers are unreadable, use the paper edge (orientation unverified)",
+    )
     return parser.parse_args()
 
 
 def main() -> None:
     args = parse_args()
     manifest = json.loads(args.manifest.read_text(encoding="utf-8"))
-    page = select_page(manifest, args.page_id)
     image = cv2.imread(str(args.image), cv2.IMREAD_COLOR)
     if image is None:
         raise SystemExit(f"could not read image: {args.image}")
-    page_width, page_height = page["page_size_mm"]
-    rectified = rectify_page(
-        image,
-        width_mm=page_width,
-        height_mm=page_height,
-        pixels_per_mm=args.pixels_per_mm,
-        already_rectified=args.already_rectified,
-    )
-    rectified = rotate_page(rectified, args.rotate)
-    expected_size = (round(page_width * args.pixels_per_mm), round(page_height * args.pixels_per_mm))
+    # Marker positions are shared by every page of a template.
+    try:
+        rectified, registration = rectify_page(
+            image,
+            page=manifest["pages"][0],
+            pixels_per_mm=args.pixels_per_mm,
+            already_rectified=args.already_rectified,
+            page_edge_fallback=args.page_edge_fallback,
+        )
+    except RuntimeError as error:
+        raise SystemExit(f"registration failed: {error}") from error
+    if registration["orientation_verified"]:
+        if args.rotate:
+            print("note: --rotate ignored; the corner markers fixed the orientation", file=sys.stderr)
+        rotation = 0
+    else:
+        rotation = args.rotate
+        rectified = rotate_page(rectified, rotation)
+
+    printed_id = read_page_code(rectified)
+    if printed_id and args.page_id and printed_id.lower() != args.page_id.lower():
+        raise SystemExit(f"--page-id {args.page_id} does not match the printed code {printed_id}")
+    try:
+        page = select_page(manifest, printed_id or args.page_id)
+    except RuntimeError as error:
+        raise SystemExit(str(error)) from error
+    registration["page_id_source"] = "printed_code" if printed_id else "argument_or_single_page"
+    expected_size = tuple(round(v * args.pixels_per_mm) for v in page["page_size_mm"])
     if (rectified.shape[1], rectified.shape[0]) != expected_size:
         rectified = cv2.resize(rectified, expected_size, interpolation=cv2.INTER_AREA)
 
@@ -197,7 +215,7 @@ def main() -> None:
     outputs = []
     for cell in page["cells"]:
         crop = crop_mm(rectified, cell["drawing_rect_mm"], args.pixels_per_mm)
-        mask = ink_mask(crop)
+        mask = ink_mask(crop, args.pixels_per_mm)
         raw_square = fit_square(crop, 512)
         mask_square = fit_square(mask, 512, binary=True)
         stem = f'{cell["target_id"]}__{page["page_id"].lower()}__{cell["cell_id"].rsplit("-", 1)[-1].lower()}'
@@ -215,6 +233,7 @@ def main() -> None:
                 "raw_asset": {"path": raw_path.name, "sha256": sha256(raw_path)},
                 "mask_asset": {"path": mask_path.name, "sha256": sha256(mask_path)},
                 "ink_fraction": round(float(np.count_nonzero(mask_square)) / mask_square.size, 6),
+                **describe_ink(mask, args.pixels_per_mm),
             }
         )
     extraction = {
@@ -224,7 +243,8 @@ def main() -> None:
         "template_manifest": str(args.manifest),
         "page_id": page["page_id"],
         "pixels_per_mm": args.pixels_per_mm,
-        "rotation": args.rotate,
+        "rotation": rotation,
+        "registration": registration,
         "rectified_page": {"path": rectified_path.name, "sha256": sha256(rectified_path)},
         "candidates": outputs,
     }
@@ -236,6 +256,11 @@ def main() -> None:
             {
                 "page_id": page["page_id"],
                 "candidates": len(outputs),
+                "drawn": sum(not item["blank"] for item in outputs),
+                "clipped_cells": [
+                    item["cell_id"] for item in outputs if item["touches_edge"] and not item["blank"]
+                ],
+                "registration": registration,
                 "output_dir": str(args.output_dir),
             },
             ensure_ascii=False,

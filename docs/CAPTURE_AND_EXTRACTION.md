@@ -7,6 +7,8 @@ leaving a large blank area for freehand work.
 
 ## Ready-to-print templates
 
+- Pilot set, start here: 3 A4 pages, 36 targets, page code printed.
+  `data/templates/capture/pilot-01/libi-pilot-01-capture-book.pdf`
 - Complete Tamil-247 book: 21 A4 pages, 12 targets per page.
   `data/templates/capture/tamil247-a4-12up/libi-ta247-capture-book.pdf`
 - `லி / li` exploration sheet: one A4 page with 12 independent proposals.
@@ -53,8 +55,16 @@ python .\tools\extract_capture_sheet.py `
   .\data\ingest\inbox\li-session
 ```
 
-Use `--rotate 180` if the rectified result is upside down. For an already aligned
-scanner image or PDF render, add `--already-rectified`.
+The four corner markers fix position and orientation, so a photo can be taken
+sideways or upside down. Three visible markers are enough. If fewer are readable
+the command stops, because a page placed wrongly would file every drawing under
+the wrong target. Two escape hatches exist, and both leave the orientation
+unverified: `--page-edge-fallback` uses the paper outline, and
+`--already-rectified` accepts an aligned scan. `--rotate` applies only to these.
+
+Sheets generated from now on carry a page-ID code. `--page-id` is then optional,
+and a mismatch is refused. The two older books have no code: keep passing
+`--page-id` for the 21-page book, or regenerate it (the geometry is unchanged).
 
 The extractor writes:
 
@@ -64,8 +74,21 @@ The extractor writes:
 - `extraction-manifest.json` with page/cell/target IDs, SHA-256 hashes, source
   image hash, crop geometry, and ink fraction.
 
-Blank cells are intentionally retained and have near-zero ink fraction; this
-preserves the distinction between “not drawn” and “missing from extraction.”
+Ink is detected by contrast against the surrounding paper, not by stretching each
+crop to full range, so blank paper yields an empty mask. Each cell also records
+`blank`, `ink_area_mm2` and `touches_edge` (the drawing may be cut off).
+
+Blank cells are intentionally retained; this preserves the distinction between “not drawn” and “missing from extraction.”
+
+## Create draft submissions
+
+```powershell
+libi import-extraction .\output\s01-p1 --creator "Libish" --session s01
+```
+
+Each drawn cell becomes `data/ingest/inbox/<submission-id>/` with the crop, mask,
+centreline SVG, measured geometry and a validated `submission.json`. Running it
+twice adds nothing. Nothing is overwritten.
 
 ## Generate a custom session
 

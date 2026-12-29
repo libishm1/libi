@@ -28,6 +28,10 @@ validation all pass.
 
 ## Phase 1 — Complete artist-ingestion loop
 
+Status: photographed sheets run from photo to ranked evidence. Open: item 3 for
+artist-supplied SVG files, and the lineage, fragment and generator-run schemas
+from item 1.
+
 1. Add event schemas for review, lineage, fragments, and generator runs rather
    than expanding one submission object indefinitely.
 2. Add a CLI command that imports an asset, calculates hash/dimensions, creates a
@@ -42,6 +46,12 @@ Exit gate: the creator can add, validate, review, revise, and trace a glyph with
 manually editing CSV files or losing the original image.
 
 ## Phase 2 — Prioritize the 247 rather than designing in table order
+
+Status: `tools/build_pilot.py` publishes `data/inventory/tamil_247_frequency.csv`
+and `pilot-01.json`. The 36 pilot targets cover 55% of the Tamil-247 units in
+running text; the 36 most frequent would cover 67% but miss coverage rules. The
+source is written Tamil (Wikipedia, web, Twitter), not Tanglish chat. Open: a
+Tanglish corpus, morphological segmentation, and 5–10 proposals per target.
 
 Build a Tanglish/Tamil corpus and estimate target frequency after Unicode
 normalization and morphological segmentation. Select a balanced starter set by:
@@ -182,8 +192,9 @@ identity.
 ## Immediate next work session
 
 1. Confirm the working definition of simultaneous versus transformed dual reading.
-2. Ingest the creator's next 10–20 manual glyphs with the JSON contract.
-3. Add the append-only review-event schema and contact-sheet command.
-4. Build a corpus-frequency table and select the pilot targets.
+2. Draw the three pilot pages, ideally several rounds, and import them.
+3. Run the blind reading test with at least five readers who are not the creator.
+4. Use the measured pen width and geometry of those drawings to set the ranges for
+   the Phase 5 variation operators.
 5. Replace the hard-coded `லி` score with measured geometry plus human review.
 6. Reproduce OCR only after installing/calibrating models; keep it optional.

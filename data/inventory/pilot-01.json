@@ -1,0 +1,253 @@
+{
+  "schema_version": "1.0",
+  "source": "wordfreq 3.1.1, Tamil word list",
+  "size": 36,
+  "share_of_running_text": 0.5541,
+  "best_possible_share_at_this_size": 0.6716,
+  "grantha_and_other_units_share": 0.0071,
+  "rules": {
+    "vowels_covered": 12,
+    "consonants_covered": 18,
+    "pure_consonants_range": [
+      6,
+      10
+    ],
+    "minimum_word_types": 10,
+    "consonant_pairs": [
+      "ல/ள",
+      "ர/ற",
+      "ந/ன",
+      "ன/ண",
+      "ல/ழ",
+      "ள/ழ"
+    ],
+    "length_pairs": [
+      "அ/ஆ",
+      "இ/ஈ",
+      "உ/ஊ",
+      "எ/ஏ",
+      "ஒ/ஓ"
+    ],
+    "seeds": [
+      "லி"
+    ]
+  },
+  "targets": [
+    {
+      "target_id": "ta247-031",
+      "tamil": "க",
+      "latin": "ka",
+      "rank": 1
+    },
+    {
+      "target_id": "ta247-022",
+      "tamil": "ம்",
+      "latin": "m",
+      "rank": 2
+    },
+    {
+      "target_id": "ta247-030",
+      "tamil": "ன்",
+      "latin": "n2",
+      "rank": 3
+    },
+    {
+      "target_id": "ta247-025",
+      "tamil": "ல்",
+      "latin": "l",
+      "rank": 4
+    },
+    {
+      "target_id": "ta247-103",
+      "tamil": "த",
+      "latin": "tha",
+      "rank": 5
+    },
+    {
+      "target_id": "ta247-107",
+      "tamil": "து",
+      "latin": "thu",
+      "rank": 6
+    },
+    {
+      "target_id": "ta247-013",
+      "tamil": "க்",
+      "latin": "k",
+      "rank": 7
+    },
+    {
+      "target_id": "ta247-024",
+      "tamil": "ர்",
+      "latin": "r",
+      "rank": 8
+    },
+    {
+      "target_id": "ta247-187",
+      "tamil": "வ",
+      "latin": "va",
+      "rank": 9
+    },
+    {
+      "target_id": "ta247-127",
+      "tamil": "ப",
+      "latin": "pa",
+      "rank": 10
+    },
+    {
+      "target_id": "ta247-003",
+      "tamil": "இ",
+      "latin": "i",
+      "rank": 11
+    },
+    {
+      "target_id": "ta247-001",
+      "tamil": "அ",
+      "latin": "a",
+      "rank": 12
+    },
+    {
+      "target_id": "ta247-105",
+      "tamil": "தி",
+      "latin": "thi",
+      "rank": 14
+    },
+    {
+      "target_id": "ta247-167",
+      "tamil": "ரு",
+      "latin": "ru",
+      "rank": 15
+    },
+    {
+      "target_id": "ta247-035",
+      "tamil": "கு",
+      "latin": "ku",
+      "rank": 16
+    },
+    {
+      "target_id": "ta247-079",
+      "tamil": "ட",
+      "latin": "Ta",
+      "rank": 17
+    },
+    {
+      "target_id": "ta247-020",
+      "tamil": "ந்",
+      "latin": "n",
+      "rank": 19
+    },
+    {
+      "target_id": "ta247-151",
+      "tamil": "ய",
+      "latin": "ya",
+      "rank": 21
+    },
+    {
+      "target_id": "ta247-028",
+      "tamil": "ள்",
+      "latin": "L",
+      "rank": 22
+    },
+    {
+      "target_id": "ta247-007",
+      "tamil": "எ",
+      "latin": "e",
+      "rank": 23
+    },
+    {
+      "target_id": "ta247-083",
+      "tamil": "டு",
+      "latin": "Tu",
+      "rank": 24
+    },
+    {
+      "target_id": "ta247-014",
+      "tamil": "ங்",
+      "latin": "ng",
+      "rank": 31
+    },
+    {
+      "target_id": "ta247-018",
+      "tamil": "ண்",
+      "latin": "N",
+      "rank": 32
+    },
+    {
+      "target_id": "ta247-227",
+      "tamil": "று",
+      "latin": "Ru",
+      "rank": 35
+    },
+    {
+      "target_id": "ta247-032",
+      "tamil": "கா",
+      "latin": "kaa",
+      "rank": 39
+    },
+    {
+      "target_id": "ta247-183",
+      "tamil": "லை",
+      "latin": "lai",
+      "rank": 49
+    },
+    {
+      "target_id": "ta247-137",
+      "tamil": "போ",
+      "latin": "poo",
+      "rank": 53
+    },
+    {
+      "target_id": "ta247-061",
+      "tamil": "செ",
+      "latin": "che",
+      "rank": 59
+    },
+    {
+      "target_id": "ta247-177",
+      "tamil": "லி",
+      "latin": "li",
+      "rank": 79
+    },
+    {
+      "target_id": "ta247-027",
+      "tamil": "ழ்",
+      "latin": "zh",
+      "rank": 88
+    },
+    {
+      "target_id": "ta247-036",
+      "tamil": "கூ",
+      "latin": "kuu",
+      "rank": 98
+    },
+    {
+      "target_id": "ta247-136",
+      "tamil": "பொ",
+      "latin": "po",
+      "rank": 105
+    },
+    {
+      "target_id": "ta247-062",
+      "tamil": "சே",
+      "latin": "chee",
+      "rank": 113
+    },
+    {
+      "target_id": "ta247-106",
+      "tamil": "தீ",
+      "latin": "thii",
+      "rank": 127
+    },
+    {
+      "target_id": "ta247-067",
+      "tamil": "ஞ",
+      "latin": "nja",
+      "rank": 153
+    },
+    {
+      "target_id": "ta247-138",
+      "tamil": "பௌ",
+      "latin": "pau",
+      "rank": 190
+    }
+  ]
+}
